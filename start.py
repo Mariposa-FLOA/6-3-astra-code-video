@@ -71,16 +71,22 @@ if '--menu' in args:
             if answer in [str(i) for i in range(1,len(options)+1)]:
                 return options[int(answer)-1][1]
             print('编号无效，请重选。')
-    preset=choose('01 / 选择样片',[('朱砂折扇','ink'),('雾岭飞鸟','peaks'),('复古示波','retro'),('黑胶动字','club')])
-    portrait=choose('02 / 选择画幅',[('横屏 16:9',False),('竖屏 9:16',True),('竖屏 3:4','3:4')])
-    width=choose('03 / 选择清晰度',[('快速试镜',960),('全高清',1920),('超高清 · 渲染时间更长',3840)])
-    height=width*9//16
-    if portrait:
-        width,height=(height,width) if portrait is True else (width*3//4,width)
-    music=input('04 / 回车使用合成节拍，或输入带引号的本地音乐路径（至少 8 秒） > ').strip().strip('"')
-    args=['--preset',preset,'--size',f'{width}x{height}']
-    if music:
-        args+=['--music',music,'--snap']
+    options=[('朱砂折扇','ink'),('雾岭飞鸟','peaks'),('复古示波','retro'),('黑胶动字','club')]
+    if (ROOT/'timeline.json').exists():
+        options.insert(0,('按当前工程分镜重新渲染（沿用原尺寸、原时长和音轨）','current'))
+    preset=choose('01 / 选择样片',options)
+    if preset=='current':
+        args=['--music',str(ROOT/'score.wav')] if (ROOT/'score.wav').exists() else []
+    else:
+        portrait=choose('02 / 选择画幅',[('横屏 16:9',False),('竖屏 9:16',True),('竖屏 3:4','3:4')])
+        width=choose('03 / 选择清晰度',[('快速试镜',960),('全高清',1920),('超高清 · 渲染时间更长',3840)])
+        height=width*9//16
+        if portrait:
+            width,height=(height,width) if portrait is True else (width*3//4,width)
+        music=input('04 / 回车使用合成节拍，或输入带引号的本地音乐路径（至少 8 秒） > ').strip().strip('"')
+        args=['--preset',preset,'--size',f'{width}x{height}']
+        if music:
+            args+=['--music',music,'--snap']
 out = Path('outputs/first')
 if '--out' in args:
     i=args.index('--out')

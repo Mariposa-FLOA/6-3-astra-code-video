@@ -155,6 +155,9 @@ def main():
   root.mkdir(parents=True,exist_ok=False)
   for sub in ['assets','scripts']:(root/sub).mkdir()
   for name in ['studio.py','check.py','scenes.py','rhythm.py','custom.py']:shutil.copyfile(HERE/name,root/'scripts'/name)
+  for file in ('start.py','requirements.txt','Start-Windows.cmd'):
+   src=HERE.parent/file
+   if src.is_file():shutil.copyfile(src,root/file)
   for src in (HERE.parent/'assets').glob('*.json'):
    if src.name in ('ink.json','peaks.json','club.json','retro.json','rain.json'):shutil.copyfile(src,root/'assets'/src.name)
   (root/'assets'/'film.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf8')
