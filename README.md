@@ -1,58 +1,106 @@
-# 6.3Astra代码视频
+![6.3 Astra 代码视频 · Code Video](media/astra.svg)
 
-**给编程助手一句画面描述，让它设计镜头、写动画、合成声音，交付一支可以继续修改的短片。** 可以从零创作，也可以先跑下面任意一种效果。
+<p align="center">
+  <a href="#start"><strong>安装 Skill</strong></a>　 ·　 <a href="#gallery">看六支样片</a>　 ·　 <a href="#render">本地渲染</a>　 ·　 <a href="#library">案例库</a>
+</p>
 
-![六种代码镜头的实际渲染帧](media/overview.jpg)
+**说出你想拍的画面，让 Codex 写出镜头。** 你可以从一句话、一段音乐或一张分镜开始。成片之外，你还能拿到分镜表、独立音轨和可以继续修改的代码。
 
-从左到右，第一行是朱砂折扇、雾岭飞鸟、复古示波，第二行是黑胶动字、山茶绽放、银环雕塑。
+> 雨夜的重庆，江面上全是橙色的灯。镜头慢慢拉远，才发现整座城倒映在一只香水瓶上。拍成 15 秒的老港片，不要人物。先给我看两秒转场。
 
-## 装进 Codex
+<a id="start"></a>
 
-在终端运行，已有同名目录请先检查版本。
+## 01　把这句话发给 Codex
+
+```text
+请安装这个 Skill，检查依赖，再用朱砂折扇渲染一支带声音的样片。
+https://github.com/Mariposa-FLOA/6-3-astra-code-video
+```
+
+安装后新开对话，输入 `$6-3-astra-code-video`，接着说你想拍什么。**不必先选模板**，助手可以为新题材编写新场景。
+
+<details>
+<summary><strong>手动安装</strong>　·　终端或 ZIP</summary>
+
+在 macOS 或 Linux 终端运行。若已安装同名 Skill，请先检查版本。
 
 ```sh
 git clone https://github.com/Mariposa-FLOA/6-3-astra-code-video.git "$HOME/.codex/skills/6-3-astra-code-video"
 ```
 
-也可以下载仓库 ZIP，解压后将包含 SKILL.md 的目录改名为 6-3-astra-code-video，放到 Codex 的 skills 目录。新开会话，直接说你想做什么。
+也可以 [下载 ZIP](https://github.com/Mariposa-FLOA/6-3-astra-code-video/archive/refs/heads/main.zip)，解压后把含 `SKILL.md` 的文件夹改名为 `6-3-astra-code-video`，放进 Codex 的 skills 目录。
 
-> 用 $6-3-astra-code-video 做一条 15 秒香水广告。雨夜重庆，旧港片色调，不出人物。最后才发现整座城都倒映在瓶子上。先给我看两秒转场。
+</details>
 
-> 用 $6-3-astra-code-video 给这段音乐做一条 30 秒竖屏时装短片。不要跳舞，用字、光影和城市空间卡点。技术你选。
+<a id="gallery"></a>
 
-> 用 $6-3-astra-code-video 先给我三个差异明显的方向，我选完再拍。
+## 02　六个镜头，六种做法
 
-用户描述决定风格。助手会在项目副本里编写新场景。命令行本身只执行已经写好的镜头。名称不绑定模型，无需专用 API 密钥。
+下方动图截自实际渲染。点击镜头名称查看分镜或源码，带声版本可在本地生成。
 
-## 先试一支带声样片
+| [01　朱砂折扇](assets/film.json) | [02　雾岭飞鸟](assets/peaks.json) |
+| :--- | :--- |
+| ![朱砂越过波纹，展开成扇](media/ink.gif) | ![雾中山脊随镜头分层移动](media/peaks.gif) |
+| **线条与形变** · `ink` | **景深与视差** · `peaks` |
+| [03　模拟信号](assets/retro.json) | [04　黑胶动字](assets/club.json) |
+| ![示波器亮起，信号收束](media/retro.gif) | ![黑胶旋转，字形随节拍落版](media/club.gif) |
+| **扫描线与余辉** · `retro` | **节奏与排版** · `club` |
+| [05　山茶绽放](assets/camellia.metal) | [06　银环雕塑](scripts/sculpture.py) |
+| ![山茶花瓣依次展开](media/flower.gif) | ![银环在灯光下交错旋转](media/silver.gif) |
+| **着色器与透光** · `Metal` | **三维运动与反射** · `Blender` |
 
-进入仓库根目录。准备 Python 3.9+、可在终端调用的 FFmpeg 和 ffprobe。FFmpeg 需支持 libx264 和 AAC。建议使用独立 Python 环境。
+<a id="render"></a>
+
+## 03　渲染第一支短片
+
+在仓库根目录运行。需要 Python 3.9+、FFmpeg 和 ffprobe。FFmpeg 需支持 libx264 和 AAC。建议在独立 Python 环境安装依赖。
 
 ```sh
 python3 -m pip install -r requirements.txt
 python3 scripts/studio.py outputs/first --preset ink
 ```
 
-打开 outputs/first/film.mp4。目录中还有分镜、时间线、音轨、接触表和可改的代码。每次使用新的输出目录。依赖就绪后可离线运行。
+打开 `outputs/first/film.mp4` 看成片。想改节奏就编辑工程里的 `assets/film.json`，想换自己的画面就从 [雨夜镜头](scripts/custom.py) 开始。每次渲染请使用新的输出目录。
 
-| 想试什么 | 命令 |
-| --- | --- |
-| 层叠山色与飞鸟 | python3 scripts/studio.py outputs/hills --preset peaks |
-| 复古终端 | python3 scripts/studio.py outputs/crt --preset retro |
-| 黑胶与动字 | python3 scripts/studio.py outputs/dance --preset club |
-| 自写镜头示范 | python3 scripts/studio.py outputs/rain --spec assets/rain.json |
-| Metal 山茶，需 Mac 和 clang | python3 scripts/special.py metal outputs/flower |
-| 三维银环，需 Blender | python3 scripts/special.py blender outputs/rings |
+<details>
+<summary><strong>换风格、做竖屏、用自己的音乐</strong></summary>
 
-通用路线可加 --size 1080x1920、--fps 30、--seconds 15 或 --music track.wav --snap。先从低分辨率试镜，确认构图和节奏再做高分辨率。复杂三维、双语字幕及商业级混音按项目定制。
+把 `track.wav` 换成已剪好的音乐路径。`--snap` 会在原切点附近寻找声音重拍，保持总时长。
 
-## 案例库与制作方法
+```sh
+python3 scripts/studio.py outputs/hills --preset peaks
+python3 scripts/studio.py outputs/crt --preset retro
+python3 scripts/studio.py outputs/mv --preset club --size 1080x1920 --seconds 15 --music track.wav --snap
+python3 scripts/studio.py outputs/night --spec assets/rain.json
+```
 
-内置 **1,063 条匿名案例参数卡**，从公开 CC0 名录提取类别、可用工具、时长和画幅，另做主题标签。没有打包第三方视频、账号或外链。可运行示例与参数卡分开，搜索结果中的建议由本项目生成。试试：
+</details>
+
+<details>
+<summary><strong>制作 Metal 或 Blender 镜头</strong></summary>
+
+山茶需要支持 Metal 的 Mac 和 clang。银环需要可在终端调用的 Blender，另存可编辑的 `shot.blend`。
+
+```sh
+python3 scripts/special.py metal outputs/flower
+python3 scripts/special.py blender outputs/rings
+```
+
+</details>
+
+<a id="library"></a>
+
+## 04　从 1,063 条案例里找方向
+
+匿名参数卡记录类别、时长、画幅和已知工具，附自动提取的题材标签。检索时可以说「找三条 30 秒左右的 Blender 案例」，也可以在本地运行：
 
 ```sh
 python3 scripts/cases.py Blender --seconds 30 --limit 3
 python3 scripts/cases.py 声画同步 --portrait
 ```
 
-[自定义镜头与卡点](references/start.md) · [五种导演方法](references/direction.md) · [渲染与验片](references/production.md)
+案例库基于公开 CC0 名录整理，提供创作线索，不含第三方原片和工程。上述六个示例均可独立运行。自然语言创作由编程助手完成，命令行负责执行已写好的镜头。
+
+---
+
+[导演笔记](references/direction.md)　 /　 [自定义镜头与卡点](references/start.md)　 /　 [渲染与验片](references/production.md)

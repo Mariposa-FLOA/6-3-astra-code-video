@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560">
+<title>6.3 Astra · 代码视频</title>
+<style>
+text{fill:#191914;font-family:Arial,Helvetica,sans-serif}
+.small{font-size:17px;font-weight:600;letter-spacing:3px}
+.rotor{animation:turn 42s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.rotor{animation:none}}
+</style>
+<rect width="1440" height="560" fill="#f5f0e4"/>
+<g transform="translate(1182 275)">
+<circle r="187" fill="#f34123"/>
+<g transform="rotate(-19) scale(1.28 1.23)"><g class="rotor" fill="none" stroke="#191811" stroke-width="1.55"><ellipse cx="178.00" cy="0.00" rx="127" ry="48" transform="rotate(35.00 178.00 0.00)"/>
+<ellipse cx="177.62" cy="9.35" rx="127" ry="48" transform="rotate(45.77 177.62 9.35)"/>
+<ellipse cx="176.48" cy="18.67" rx="127" ry="48" transform="rotate(56.28 176.48 18.67)"/>
+<ellipse cx="174.58" cy="27.90" rx="127" ry="48" transform="rotate(66.25 174.58 27.90)"/>
+<ellipse cx="171.93" cy="37.01" rx="127" ry="48" transform="rotate(75.46 171.93 37.01)"/>
+<ellipse cx="168.55" cy="45.97" rx="127" ry="48" transform="rotate(83.68 168.55 45.97)"/>
+<ellipse cx="164.45" cy="54.72" rx="127" ry="48" transform="rotate(90.76 164.45 54.72)"/>
+<ellipse cx="159.64" cy="63.25" rx="127" ry="48" transform="rotate(96.56 159.64 63.25)"/>
+<ellipse cx="154.15" cy="71.50" rx="127" ry="48" transform="rotate(101.00 154.15 71.50)"/>
+<ellipse cx="148.00" cy="79.45" rx="127" ry="48" transform="rotate(104.06 148.00 79.45)"/>
+<ellipse cx="141.22" cy="87.05" rx="127" ry="48" transform="rotate(105.76 141.22 87.05)"/>
+<ellipse cx="133.83" cy="94.29" rx="127" ry="48" transform="rotate(106.18 133.83 94.29)"/>
+<ellipse cx="125.87" cy="101.12" rx="127" ry="48" transform="rotate(105.46 125.87 101.12)"/>
+<ellipse cx="117.36" cy="107.51" rx="127" ry="48" transform="rotate(103.75 117.36 107.51)"/>
+<ellipse cx="108.36" cy="113.45" rx="127" ry="48" transform="rotate(101.28 108.36 113.45)"/>
+<ellipse cx="98.89" cy="118.90" rx="127" ry="48" transform="rotate(98.27 98.89 118.90)"/>
+<ellipse cx="89.00" cy="123.84" rx="127" ry="48" transform="rotate(95.00 89.00 123.84)"/>
+<ellipse cx="78.73" cy="128.25" rx="127" ry="48" transform="rotate(91.73 78.73 128.25)"/>
+<ellipse cx="68.12" cy="132.11" rx="127" ry="48" transform="rotate(88.72 68.12 132.11)"/>
+<ellipse cx="57.22" cy="135.41" rx="127" ry="48" transform="rotate(86.25 57.22 135.41)"/>
+<ellipse cx="46.07" cy="138.13" rx="127" ry="48" transform="rotate(84.54 46.07 138.13)"/>
+<ellipse cx="34.73" cy="140.25" rx="127" ry="48" transform="rotate(83.82 34.73 140.25)"/>
+<ellipse cx="23.23" cy="141.78" rx="127" ry="48" transform="rotate(84.24 23.23 141.78)"/>
+<ellipse cx="11.64" cy="142.69" rx="127" ry="48" transform="rotate(85.94 11.64 142.69)"/>
+<ellipse cx="0.00" cy="143.00" rx="127" ry="48" transform="rotate(89.00 0.00 143.00)"/>
+<ellipse cx="-11.64" cy="142.69" rx="127" ry="48" transform="rotate(93.44 -11.64 142.69)"/>
+<ellipse cx="-23.23" cy="141.78" rx="127" ry="48" transform="rotate(99.24 -23.23 141.78)"/>
+<ellipse cx="-34.73" cy="140.25" rx="127" ry="48" transform="rotate(106.32 -34.73 140.25)"/>
+<ellipse cx="-46.07" cy="138.13" rx="127" ry="48" transform="rotate(114.54 -46.07 138.13)"/>
+<ellipse cx="-57.22" cy="135.41" rx="127" ry="48" transform="rotate(123.75 -57.22 135.41)"/>
+<ellipse cx="-68.12" cy="132.11" rx="127" ry="48" transform="rotate(133.72 -68.12 132.11)"/>
+<ellipse cx="-78.73" cy="128.25" rx="127" ry="48" transform="rotate(144.23 -78.73 128.25)"/>
+<ellipse cx="-89.00" cy="123.84" rx="127" ry="48" transform="rotate(155.00 -89.00 123.84)"/>
+<ellipse cx="-98.89" cy="118.90" rx="127" ry="48" transform="rotate(165.77 -98.89 118.90)"/>
+<ellipse cx="-108.36" cy="113.45" rx="127" ry="48" transform="rotate(176.28 -108.36 113.45)"/>
+<ellipse cx="-117.36" cy="107.51" rx="127" ry="48" transform="rotate(186.25 -117.36 107.51)"/>
+<ellipse cx="-125.87" cy="101.12" rx="127" ry="48" transform="rotate(195.46 -125.87 101.12)"/>
+<ellipse cx="-133.83" cy="94.29" rx="127" ry="48" transform="rotate(203.68 -133.83 94.29)"/>
+<ellipse cx="-141.22" cy="87.05" rx="127" ry="48" transform="rotate(210.76 -141.22 87.05)"/>
+<ellipse cx="-148.00" cy="79.45" rx="127" ry="48" transform="rotate(216.56 -148.00 79.45)"/>
+<ellipse cx="-154.15" cy="71.50" rx="127" ry="48" transform="rotate(221.00 -154.15 71.50)"/>
+<ellipse cx="-159.64" cy="63.25" rx="127" ry="48" transform="rotate(224.06 -159.64 63.25)"/>
+<ellipse cx="-164.45" cy="54.72" rx="127" ry="48" transform="rotate(225.76 -164.45 54.72)"/>
+<ellipse cx="-168.55" cy="45.97" rx="127" ry="48" transform="rotate(226.18 -168.55 45.97)"/>
+<ellipse cx="-171.93" cy="37.01" rx="127" ry="48" transform="rotate(225.46 -171.93 37.01)"/>
+<ellipse cx="-174.58" cy="27.90" rx="127" ry="48" transform="rotate(223.75 -174.58 27.90)"/>
+<ellipse cx="-176.48" cy="18.67" rx="127" ry="48" transform="rotate(221.28 -176.48 18.67)"/>
+<ellipse cx="-177.62" cy="9.35" rx="127" ry="48" transform="rotate(218.27 -177.62 9.35)"/>
+<ellipse cx="-178.00" cy="0.00" rx="127" ry="48" transform="rotate(215.00 -178.00 0.00)"/>
+<ellipse cx="-177.62" cy="-9.35" rx="127" ry="48" transform="rotate(211.73 -177.62 -9.35)"/>
+<ellipse cx="-176.48" cy="-18.67" rx="127" ry="48" transform="rotate(208.72 -176.48 -18.67)"/>
+<ellipse cx="-174.58" cy="-27.90" rx="127" ry="48" transform="rotate(206.25 -174.58 -27.90)"/>
+<ellipse cx="-171.93" cy="-37.01" rx="127" ry="48" transform="rotate(204.54 -171.93 -37.01)"/>
+<ellipse cx="-168.55" cy="-45.97" rx="127" ry="48" transform="rotate(203.82 -168.55 -45.97)"/>
+<ellipse cx="-164.45" cy="-54.72" rx="127" ry="48" transform="rotate(204.24 -164.45 -54.72)"/>
+<ellipse cx="-159.64" cy="-63.25" rx="127" ry="48" transform="rotate(205.94 -159.64 -63.25)"/>
+<ellipse cx="-154.15" cy="-71.50" rx="127" ry="48" transform="rotate(209.00 -154.15 -71.50)"/>
+<ellipse cx="-148.00" cy="-79.45" rx="127" ry="48" transform="rotate(213.44 -148.00 -79.45)"/>
+<ellipse cx="-141.22" cy="-87.05" rx="127" ry="48" transform="rotate(219.24 -141.22 -87.05)"/>
+<ellipse cx="-133.83" cy="-94.29" rx="127" ry="48" transform="rotate(226.32 -133.83 -94.29)"/>
+<ellipse cx="-125.87" cy="-101.12" rx="127" ry="48" transform="rotate(234.54 -125.87 -101.12)"/>
+<ellipse cx="-117.36" cy="-107.51" rx="127" ry="48" transform="rotate(243.75 -117.36 -107.51)"/>
+<ellipse cx="-108.36" cy="-113.45" rx="127" ry="48" transform="rotate(253.72 -108.36 -113.45)"/>
+<ellipse cx="-98.89" cy="-118.90" rx="127" ry="48" transform="rotate(264.23 -98.89 -118.90)"/>
+<ellipse cx="-89.00" cy="-123.84" rx="127" ry="48" transform="rotate(275.00 -89.00 -123.84)"/>
+<ellipse cx="-78.73" cy="-128.25" rx="127" ry="48" transform="rotate(285.77 -78.73 -128.25)"/>
+<ellipse cx="-68.12" cy="-132.11" rx="127" ry="48" transform="rotate(296.28 -68.12 -132.11)"/>
+<ellipse cx="-57.22" cy="-135.41" rx="127" ry="48" transform="rotate(306.25 -57.22 -135.41)"/>
+<ellipse cx="-46.07" cy="-138.13" rx="127" ry="48" transform="rotate(315.46 -46.07 -138.13)"/>
+<ellipse cx="-34.73" cy="-140.25" rx="127" ry="48" transform="rotate(323.68 -34.73 -140.25)"/>
+<ellipse cx="-23.23" cy="-141.78" rx="127" ry="48" transform="rotate(330.76 -23.23 -141.78)"/>
+<ellipse cx="-11.64" cy="-142.69" rx="127" ry="48" transform="rotate(336.56 -11.64 -142.69)"/>
+<ellipse cx="-0.00" cy="-143.00" rx="127" ry="48" transform="rotate(341.00 -0.00 -143.00)"/>
+<ellipse cx="11.64" cy="-142.69" rx="127" ry="48" transform="rotate(344.06 11.64 -142.69)"/>
+<ellipse cx="23.23" cy="-141.78" rx="127" ry="48" transform="rotate(345.76 23.23 -141.78)"/>
+<ellipse cx="34.73" cy="-140.25" rx="127" ry="48" transform="rotate(346.18 34.73 -140.25)"/>
+<ellipse cx="46.07" cy="-138.13" rx="127" ry="48" transform="rotate(345.46 46.07 -138.13)"/>
+<ellipse cx="57.22" cy="-135.41" rx="127" ry="48" transform="rotate(343.75 57.22 -135.41)"/>
+<ellipse cx="68.12" cy="-132.11" rx="127" ry="48" transform="rotate(341.28 68.12 -132.11)"/>
+<ellipse cx="78.73" cy="-128.25" rx="127" ry="48" transform="rotate(338.27 78.73 -128.25)"/>
+<ellipse cx="89.00" cy="-123.84" rx="127" ry="48" transform="rotate(335.00 89.00 -123.84)"/>
+<ellipse cx="98.89" cy="-118.90" rx="127" ry="48" transform="rotate(331.73 98.89 -118.90)"/>
+<ellipse cx="108.36" cy="-113.45" rx="127" ry="48" transform="rotate(328.72 108.36 -113.45)"/>
+<ellipse cx="117.36" cy="-107.51" rx="127" ry="48" transform="rotate(326.25 117.36 -107.51)"/>
+<ellipse cx="125.87" cy="-101.12" rx="127" ry="48" transform="rotate(324.54 125.87 -101.12)"/>
+<ellipse cx="133.83" cy="-94.29" rx="127" ry="48" transform="rotate(323.82 133.83 -94.29)"/>
+<ellipse cx="141.22" cy="-87.05" rx="127" ry="48" transform="rotate(324.24 141.22 -87.05)"/>
+<ellipse cx="148.00" cy="-79.45" rx="127" ry="48" transform="rotate(325.94 148.00 -79.45)"/>
+<ellipse cx="154.15" cy="-71.50" rx="127" ry="48" transform="rotate(329.00 154.15 -71.50)"/>
+<ellipse cx="159.64" cy="-63.25" rx="127" ry="48" transform="rotate(333.44 159.64 -63.25)"/>
+<ellipse cx="164.45" cy="-54.72" rx="127" ry="48" transform="rotate(339.24 164.45 -54.72)"/>
+<ellipse cx="168.55" cy="-45.97" rx="127" ry="48" transform="rotate(346.32 168.55 -45.97)"/>
+<ellipse cx="171.93" cy="-37.01" rx="127" ry="48" transform="rotate(354.54 171.93 -37.01)"/>
+<ellipse cx="174.58" cy="-27.90" rx="127" ry="48" transform="rotate(363.75 174.58 -27.90)"/>
+<ellipse cx="176.48" cy="-18.67" rx="127" ry="48" transform="rotate(373.72 176.48 -18.67)"/>
+<ellipse cx="177.62" cy="-9.35" rx="127" ry="48" transform="rotate(384.23 177.62 -9.35)"/>
+</g></g>
+</g>
+<g transform="translate(70 61)">
+<circle cx="10" cy="-6" r="10" fill="#f34123"/>
+<text class="small" x="36">CODE VIDEO　/　MOTION STUDIES</text>
+</g>
+<text x="92" y="355" textLength="604" lengthAdjust="spacingAndGlyphs" style="font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:310px;letter-spacing:-14px">Astra</text>
+<text x="637" y="157" style="font-family:Helvetica,Arial,sans-serif;font-size:74px;letter-spacing:-5px;font-weight:700;fill:#ef391c">6.3</text>
+<path stroke="#191811" stroke-width="2" d="M70 424H711"/>
+<text x="68" y="498" style="font-size:44px;font-weight:700;letter-spacing:7px;font-family:'PingFang SC','Noto Sans CJK SC',sans-serif">代码视频</text>
+<text x="711" y="492" class="small" text-anchor="end">A CODEX SKILL</text>
+</svg>
