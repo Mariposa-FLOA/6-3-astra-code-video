@@ -72,6 +72,9 @@ def picture(scene,u,w,h,palette,seed):
     pts.append(point(x*cos(theta)-y*sin(theta),x*sin(theta)+y*cos(theta)))
    line(pts,paper if j%7 else red,.0014)
   disc(0,0,(.056+.084*(1-k))*a,red)
+ elif scene in ('lunar','rush','silkprint','coronation'):
+  import lunar
+  lunar.draw(scene,u,W,H,d,palette,R)
  else:
   import custom, scenes
   if not custom.draw(scene,u,W,H,d,palette,R):scenes.draw(scene,u,W,H,d,palette,R)
@@ -103,7 +106,9 @@ def main():
  ap.add_argument('project',type=Path,nargs='?')
  ap.add_argument('--list',action='store_true')
  group=ap.add_mutually_exclusive_group()
- group.add_argument('--preset',choices=['ink','peaks','retro','club'])
+ group.add_argument('--preset',choices=['ink','peaks','retro','club','vj'])
+ ap.add_argument('--vj',type=float,metavar='0..1')
+ ap.add_argument('--beats',type=Path)
  ap.add_argument('--snap',action='store_true')
  ap.add_argument('--seconds',type=float)
  ap.add_argument('--size')
@@ -112,7 +117,7 @@ def main():
  ap.add_argument('--music',type=Path)
  opt=ap.parse_args()
  if opt.list:
-  print('ink  朱砂折扇 | peaks  雾岭飞鸟 | retro  模拟信号 | club  黑胶动字')
+  print('ink  朱砂折扇 | peaks  雾岭飞鸟 | retro  模拟信号 | club  黑胶动字 | vj  月冕')
   return
  if not opt.project:ap.error('choose an output directory')
  if opt.snap and not opt.music:ap.error('--snap needs --music')
@@ -125,6 +130,11 @@ def main():
  for tool in ('ffmpeg','ffprobe'):
   if not shutil.which(tool):sys.exit('Missing '+tool+' on PATH')
  cfg=json.loads(opt.spec.read_text(encoding='utf8'))
+ level=(1 if opt.beats else cfg.get('vj',0)) if opt.vj is None else opt.vj
+ if not 0<=level<=1:ap.error('--vj 强度请填 0 到 1')
+ if opt.beats and not opt.beats.is_file():ap.error('找不到节奏表')
+ if opt.beats and not level:ap.error('--beats 需要非零强度')
+ cfg['vj']=level
  if opt.size:
   dims=opt.size.lower().replace('×','x').split('x')
   if len(dims)!=2 or not all(i.isdecimal() for i in dims):ap.error('尺寸示例 1080x1920，宽高均为偶数。')
@@ -152,18 +162,25 @@ def main():
    with wave.open(str(prepared)) as wav:
     if wav.getnframes()<round(total*48000/fps)-1:
      ap.error(f'音乐只有 {wav.getnframes()/48000:.3f} 秒，成片需要 {total/fps:.3f} 秒。请换曲或用 --seconds 缩短时长。')
+  if level:
+   import pulse
+   if not opt.music:
+    prepared=Path(temp)/'score.wav'
+    score(prepared,shots,fps)
+   cues=pulse.prepare(Path(temp),fps,total,level,opt.beats)
   root.mkdir(parents=True,exist_ok=False)
   for sub in ['assets','scripts']:(root/sub).mkdir()
-  for name in ['studio.py','check.py','scenes.py','rhythm.py','custom.py']:shutil.copyfile(HERE/name,root/'scripts'/name)
+  for name in ['studio.py','check.py','scenes.py','rhythm.py','custom.py','pulse.py','lunar.py']:shutil.copyfile(HERE/name,root/'scripts'/name)
   for file in ('start.py','requirements.txt','Start-Windows.cmd'):
    src=HERE.parent/file
    if src.is_file():shutil.copyfile(src,root/file)
   for src in (HERE.parent/'assets').glob('*.json'):
-   if src.name in ('ink.json','peaks.json','club.json','retro.json','rain.json'):shutil.copyfile(src,root/'assets'/src.name)
+   if src.name in ('ink.json','peaks.json','club.json','retro.json','rain.json','vj.json'):shutil.copyfile(src,root/'assets'/src.name)
   (root/'assets'/'film.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf8')
   (root/'timeline.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf8')
   sound=root/'score.wav'
-  if opt.music:shutil.copyfile(prepared,sound)
+  if level:shutil.copyfile(Path(temp)/"beat-map.csv",root/"beat-map.csv")
+  if opt.music or level:shutil.copyfile(prepared,sound)
   else:score(sound,shots,fps)
  out=root/'film.mp4';size=f'{w}x{h}'
  cmd=['ffmpeg','-nostdin','-v','error','-f','rawvideo','-pixel_format','rgb24','-video_size',size,'-framerate',str(fps),'-i','pipe:0','-i',str(sound),'-vf','scale=out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709','-c:v','libx264','-preset','fast','-crf','16','-c:a','aac','-b:a','256k','-movflags','+faststart',str(out)]
@@ -172,7 +189,9 @@ def main():
    print(s['scene'],s['start'],s['end'],flush=True)
    for i in range(s['start'],s['end']):
     u=(i-s['start'])/max(1,s['end']-s['start']-1)
-    enc.stdin.write(picture(s['scene'],u,w,h,cfg['palette'],cfg['seed']+j).tobytes())
+    frame=picture(s['scene'],u,w,h,cfg['palette'],cfg['seed']+j)
+    if level:frame=pulse.apply(frame,cues[i],i/fps)
+    enc.stdin.write(frame.tobytes())
  if enc.returncode:sys.exit(enc.returncode)
  subprocess.run([sys.executable,str(root/'scripts'/'check.py'),str(out),size,str(fps),str(total),'--sheet',str(root/'sheet.jpg')],check=True)
  print('成片',out)

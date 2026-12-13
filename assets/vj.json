@@ -1,0 +1,10 @@
+{
+ "name":"月冕 / VJ Study", "size":[960,540], "fps":24, "seed":41, "vj":0.86,
+ "palette":["#fff3cd","#04091c","#ff9e21"],
+ "shots":[
+  {"scene":"lunar","seconds":2,"note":110,"action":"月蚀前，蓝蝶从微距退入轨道"},
+  {"scene":"rush","seconds":2,"note":82.41,"action":"贴近蝶翼穿越棱镜灯廊"},
+  {"scene":"silkprint","seconds":2,"note":146.83,"action":"画格展开，蝶翼四色套印"},
+  {"scene":"coronation","seconds":2,"note":110,"action":"蝶群收拢，金冠落定"}
+ ]
+}

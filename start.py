@@ -26,6 +26,7 @@ python start.py --setup      按需创建 .venv、安装 Pillow 并试渲
 python start.py              自动选择空目录并制作带声样片
 python start.py --preset peaks --size 540x720 --seconds 5
 python start.py --out "我的短片" --preset club --music music.wav --snap
+python start.py --preset vj --vj 0.8
 python start.py --list       展示通用路线
 可传递 studio.py 的选项。输出目录用 --out 指定。""")
     sys.exit()
@@ -71,7 +72,7 @@ if '--menu' in args:
             if answer in [str(i) for i in range(1,len(options)+1)]:
                 return options[int(answer)-1][1]
             print('编号无效，请重选。')
-    options=[('朱砂折扇','ink'),('雾岭飞鸟','peaks'),('复古示波','retro'),('黑胶动字','club')]
+    options=[('朱砂折扇','ink'),('雾岭飞鸟','peaks'),('复古示波','retro'),('黑胶动字','club'),('月冕 VJ · 跟随音乐','vj')]
     if (ROOT/'timeline.json').exists():
         options.insert(0,('按当前工程分镜重新渲染（沿用原尺寸、原时长和音轨）','current'))
     preset=choose('01 / 选择样片',options)

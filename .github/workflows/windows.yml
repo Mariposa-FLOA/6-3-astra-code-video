@@ -35,7 +35,7 @@ jobs:
           $root = "$env:RUNNER_TEMP/影片 测试"
           Expand-Archive "$env:RUNNER_TEMP/astra.zip" -DestinationPath $root
           Set-Location $root
-          @('4','2','1','') | & .\Start-Windows.cmd
+          @('5','2','1','') | & .\Start-Windows.cmd
           if ($LASTEXITCODE -ne 0) { throw "Launcher failed" }
           python -X utf8 scripts/check.py outputs/first/film.mp4 540x960 24 192
           if ($LASTEXITCODE -ne 0) { throw "Wrong output" }

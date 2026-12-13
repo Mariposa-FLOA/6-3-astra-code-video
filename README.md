@@ -1,7 +1,7 @@
 ![6.3 Astra 代码视频 · Code Video](media/astra.svg)
 
 <p align="center">
-  <a href="#windows">Windows 双击运行</a>　 ·　 <a href="#start"><strong>安装 Skill</strong></a>　 ·　 <a href="#gallery">看六支样片</a>　 ·　 <a href="#render">本地渲染</a>　 ·　 <a href="#library">案例库</a>
+  <a href="#windows">Windows 双击运行</a>　 ·　 <a href="#start"><strong>安装 Skill</strong></a>　 ·　 <a href="#gallery">样片画廊</a>　 ·　 <a href="#render">本地渲染</a>　 ·　 <a href="#library">案例库</a>
 </p>
 
 **说出你想拍的画面，让 Codex 写出镜头。** 你可以从一句话、一段音乐或一张分镜开始。成片之外，你还能拿到分镜表、独立音轨和可以继续修改的代码。
@@ -33,7 +33,7 @@ winget install --id Gyan.FFmpeg -e
 
 </details>
 
-双击菜单提供四种通用样片，支持 16:9、9:16 和 3:4。想按自己的创意制作，请使用下方的 Codex 入口。Blender 银环需要另装 Blender，Metal 山茶仅适用于 Mac。
+双击菜单提供五种通用样片，支持 16:9、9:16 和 3:4。想按自己的创意制作，请使用下方的 Codex 入口。Blender 银环需要另装 Blender，Metal 山茶仅适用于 Mac。
 
 <a id="start"></a>
 
@@ -70,7 +70,31 @@ git clone https://github.com/Mariposa-FLOA/6-3-astra-code-video.git "$HOME/.code
 
 <a id="gallery"></a>
 
-## 02　六个镜头，六种做法
+## 02　月冕 / VJ
+
+同一只蓝蝶，两个版本。左边是可在 Windows、Mac、Linux 上运行的平面动画，右边是 Mac 专用的 30 秒 Metal 渲染节选。
+
+| 轻量版 · 8 秒 | Metal 版 · 30 秒 |
+| :--- | :--- |
+| ![蝶翼与波普印刷](media/pulse.gif) | ![王冠、蓝蝶与霓虹灯廊](media/moon.gif) |
+| [改分镜](assets/vj.json) | [改着色器](assets/moon.metal) |
+
+**Windows** 双击 `Start-Windows.cmd` 选第 **5** 项，或者将以下命令的 `python3` 换成 `py -3`。没有歌曲也能生成带声样片。
+
+```sh
+python3 start.py --setup --preset vj
+```
+
+**Mac 高细节版** 需要 Apple GPU 与 clang。使用下方命令生成独立工程。
+
+```sh
+python3 start.py --setup --doctor
+.venv/bin/python scripts/moon.py outputs/moon
+```
+
+请使用自己有权使用的音乐。换歌时直接给出本地音频路径，程序离线分析并导出可编辑的 `beat-map.csv`。普通预设也能加 `--vj 0.7`。详见 [音乐卡点与改剪](references/vj.md)。
+
+### 更多镜头
 
 下方动图截自实际渲染。点击镜头名称查看分镜或源码，带声版本可在本地生成。
 
@@ -167,7 +191,7 @@ python3 scripts/cases.py Blender --seconds 30 --limit 3
 python3 scripts/cases.py 声画同步 --portrait
 ```
 
-案例库基于公开 CC0 名录整理，提供创作线索，不含第三方原片和工程。上述六个示例均可独立运行。自然语言创作由编程助手完成，命令行负责执行已写好的镜头。
+案例库基于公开 CC0 名录整理，提供创作线索，不含第三方原片和工程。上述示例均可独立运行。自然语言创作由编程助手完成，命令行负责执行已写好的镜头。
 
 ---
 

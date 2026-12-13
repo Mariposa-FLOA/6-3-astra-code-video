@@ -42,3 +42,21 @@ with tempfile.TemporaryDirectory(prefix='Astra 试镜 ') as tmp:
         assert json.loads((work/key/'timeline.json').read_text(encoding='utf8'))['shots'][0]['scene']==dict(ink='tide',club='press',retro='trace',peaks='mist')[key]
     run(first/'scripts/studio.py','自由 创作','--spec',first/'assets/rain.json','--size','180x320')
     print('PASS: 7 renders, 4 rejected inputs, original file preserved')
+    import csv
+    run(launch,'--preset','vj','--out','舞台','--seconds','2','--fps','30','--size','180x240',
+        '--music',first/'score.wav','--snap')
+    show=work/'舞台'
+    rows=list(csv.DictReader((show/'beat-map.csv').read_text().splitlines()))
+    assert rows and all(0<=int(r['frame'])<60 and 0<float(r['power'])<=1 for r in rows)
+    assert (show/'scripts/lunar.py').exists()
+    track=work/'节拍.csv'
+    track.write_text('frame,kind,power\n3,kick,1\n18,accent,0.75\n45,impact,1\n',encoding='utf8')
+    run(show/'start.py','--out','重剪','--music',show/'score.wav','--beats',track)
+    assert (work/'重剪/beat-map.csv').read_text().splitlines()[2]=='18,accent,0.75'
+    run(launch,'--preset','club','--vj','.6','--seconds','1','--size','240x180','--out','俱乐部')
+    assert (work/'俱乐部/beat-map.csv').exists()
+    run(launch,'--vj','1.2','--out','错误',fail=True)
+    track.write_text('frame,kind,power\n3000,kick,1\n',encoding='utf8')
+    run(launch,'--preset','vj','--beats',track,'--out','错误',fail=True)
+    assert not (work/'错误').exists()
+    print('PASS: VJ auto analysis, edited cue sheet, optional VJ, invalid strength')
