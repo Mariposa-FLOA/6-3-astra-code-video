@@ -43,3 +43,9 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw "Doctor failed" }
           python -X utf8 tests/smoke.py
           if ($LASTEXITCODE -ne 0) { throw "Smoke tests failed" }
+          Move-Item outputs/first "$env:RUNNER_TEMP/改剪 工程"
+          Set-Location "$env:RUNNER_TEMP/改剪 工程"
+          @('1') | & .\Start-Windows.cmd
+          if ($LASTEXITCODE -ne 0) { throw "Project launcher failed" }
+          python -X utf8 scripts/check.py outputs/first/film.mp4 540x960 24 192 --same-audio film.mp4
+          if ($LASTEXITCODE -ne 0) { throw "Re-render mismatch" }
