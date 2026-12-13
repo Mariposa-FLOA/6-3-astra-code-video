@@ -1,12 +1,38 @@
 ![6.3 Astra 代码视频 · Code Video](media/astra.svg)
 
 <p align="center">
-  <a href="#start"><strong>安装 Skill</strong></a>　 ·　 <a href="#gallery">看六支样片</a>　 ·　 <a href="#render">本地渲染</a>　 ·　 <a href="#library">案例库</a>
+  <a href="#windows">Windows 双击运行</a>　 ·　 <a href="#start"><strong>安装 Skill</strong></a>　 ·　 <a href="#gallery">看六支样片</a>　 ·　 <a href="#render">本地渲染</a>　 ·　 <a href="#library">案例库</a>
 </p>
 
 **说出你想拍的画面，让 Codex 写出镜头。** 你可以从一句话、一段音乐或一张分镜开始。成片之外，你还能拿到分镜表、独立音轨和可以继续修改的代码。
 
 > 雨夜的重庆，江面上全是橙色的灯。镜头慢慢拉远，才发现整座城倒映在一只香水瓶上。拍成 15 秒的老港片，不要人物。先给我看两秒转场。
+
+<a id="windows"></a>
+
+## Windows　解压后双击启动
+
+**[下载完整 ZIP](https://github.com/Mariposa-FLOA/6-3-astra-code-video/archive/refs/heads/main.zip)**　·　[查看 Windows 测试结果](https://github.com/Mariposa-FLOA/6-3-astra-code-video/actions/workflows/windows.yml)
+
+1. **全部解压**到可写目录，打开包含 `SKILL.md` 的文件夹，双击 **`Start-Windows.cmd`**。无需以管理员身份运行。
+2. **按编号选择**样片、画幅和清晰度。第一次建议直接按四次回车，使用默认横屏试镜和合成节拍。也可以在最后一步粘贴至少 8 秒的本地音乐路径。
+3. **打开成片**。验片通过后自动打开工程目录，双击 `film.mp4` 播放。再次运行会创建新目录，保留原片。
+
+<details>
+<summary><strong>第一次运行缺 Python 或 FFmpeg？</strong></summary>
+
+在 Windows 终端只运行缺少项对应的命令。安装完成后关闭终端，再次双击启动器。
+
+```powershell
+winget install --id Python.Python.3.12 -e
+winget install --id Gyan.FFmpeg -e
+```
+
+没有 WinGet 时，可手动安装 Python 3.9+，勾选加入 PATH。也可以把可信的 FFmpeg 完整版中的 `ffmpeg.exe` 和 `ffprobe.exe` 一起放到仓库下的 `tools\ffmpeg\bin\`，启动器会自动识别。首次安装 Pillow 需要联网。若使用嵌入版 Python 或系统禁止创建虚拟环境，请换用完整的 Python 安装版。系统依赖不会静默安装。
+
+</details>
+
+双击菜单提供四种通用样片，支持 16:9、9:16 和 3:4。想按自己的创意制作，请使用下方的 Codex 入口。Blender 银环需要另装 Blender，Metal 山茶仅适用于 Mac。
 
 <a id="start"></a>
 
@@ -23,7 +49,15 @@ https://github.com/Mariposa-FLOA/6-3-astra-code-video
 <details>
 <summary><strong>手动安装</strong>　·　终端或 ZIP</summary>
 
-在 macOS 或 Linux 终端运行。若已安装同名 Skill，请先检查版本。
+若已安装同名 Skill，请先检查版本。
+
+Windows PowerShell（已安装 Git）
+
+```powershell
+git clone https://github.com/Mariposa-FLOA/6-3-astra-code-video.git "$HOME\.codex\skills\6-3-astra-code-video"
+```
+
+macOS / Linux
 
 ```sh
 git clone https://github.com/Mariposa-FLOA/6-3-astra-code-video.git "$HOME/.codex/skills/6-3-astra-code-video"

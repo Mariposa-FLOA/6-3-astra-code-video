@@ -18,6 +18,8 @@ description: 6.3Astra代码视频。用于用户要用代码做电影感短片�
 
 ## 首次使用
 
+- Windows 用户只想看样片时，可解压后双击 Start-Windows.cmd。助手代跑时用 py -3 或 python 直接调用 start.py --setup，避免等待交互菜单。启用 UTF-8，路径使用引号。若缺 Python 或 FFmpeg，按 README 的 Windows 小节处理。通用路线不依赖 Bash。Windows 需要三维时可用 Blender，不能运行 Metal。
+
 - 用本 Skill 的绝对路径定位 start.py。安装后在用户项目工作目录执行 python3 <技能目录>/start.py --doctor。Windows 用 py -3。缺 FFmpeg 时先处理系统依赖。首次按需运行 --setup --doctor 安装独立环境，不要把依赖装到全局。没有写权限时在工作目录复制工具包再安装依赖。
 - 用户要求试跑时执行 python3 <技能目录>/start.py，返回实际输出路径和验证结果。用户直接委托新片时跳过默认演示，复制工具包到项目副本，写新镜头，用 --spec 运行。仅咨询不自动安装或试渲。
 
