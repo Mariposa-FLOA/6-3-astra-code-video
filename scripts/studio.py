@@ -1,5 +1,5 @@
 """Standalone editable motion study. Python 3.9+, Pillow, FFmpeg and ffprobe."""
-import argparse, json, random, shutil, sys, subprocess, wave
+import tempfile, argparse, json, random, shutil, sys, subprocess, wave
 from math import sin, cos, exp, tau, pi
 from pathlib import Path
 from array import array
@@ -97,12 +97,13 @@ def main():
  ap=argparse.ArgumentParser()
  ap.add_argument('project',type=Path,nargs='?')
  ap.add_argument('--list',action='store_true')
- ap.add_argument('--preset',choices=['ink','peaks','retro','club'])
+ group=ap.add_mutually_exclusive_group()
+ group.add_argument('--preset',choices=['ink','peaks','retro','club'])
  ap.add_argument('--snap',action='store_true')
  ap.add_argument('--seconds',type=float)
  ap.add_argument('--size')
  ap.add_argument('--fps',type=int)
- ap.add_argument('--spec',type=Path,default=HERE.parent/'assets'/'film.json')
+ group.add_argument('--spec',type=Path,default=HERE.parent/'assets'/'film.json')
  ap.add_argument('--music',type=Path)
  opt=ap.parse_args()
  if opt.list:
@@ -110,12 +111,20 @@ def main():
   return
  if not opt.project:ap.error('choose an output directory')
  if opt.snap and not opt.music:ap.error('--snap needs --music')
- if opt.preset and '--spec' in sys.argv:ap.error('choose preset or spec')
- if opt.preset:opt.spec=HERE.parent/'assets'/('film.json' if opt.preset=='ink' else opt.preset+'.json')
+ if opt.project.exists():ap.error('目录已存在，未覆盖任何文件。请另选目录或用 start.py 自动编号。')
+ if opt.music and not opt.music.is_file():ap.error('找不到音乐文件，请检查路径。')
+ if opt.preset:
+  opt.spec=HERE.parent/'assets'/(opt.preset+'.json')
+  if opt.preset=='ink' and not opt.spec.exists():opt.spec=HERE.parent/'assets'/'film.json'
+ if not opt.spec.is_file():ap.error('找不到分镜文件 '+str(opt.spec))
  for tool in ('ffmpeg','ffprobe'):
   if not shutil.which(tool):sys.exit('Missing '+tool+' on PATH')
  cfg=json.loads(opt.spec.read_text(encoding='utf8'))
- if opt.size:cfg['size']=list(map(int,opt.size.lower().split('x')))
+ if opt.size:
+  dims=opt.size.lower().replace('×','x').split('x')
+  if len(dims)!=2 or not all(i.isdecimal() for i in dims):ap.error('尺寸示例 1080x1920，宽高均为偶数。')
+  cfg['size']=list(map(int,dims))
+ if not cfg['shots'] or any(s['seconds']<=0 for s in cfg['shots']):ap.error('请提供时长大于零的镜头。')
  if opt.fps is not None:cfg['fps']=opt.fps
  if opt.seconds is not None:
   scale=opt.seconds/sum(s['seconds'] for s in cfg['shots'])
@@ -131,17 +140,23 @@ def main():
   snap(opt.music,shots,fps,total)
   for s in shots:s['seconds']=(s['end']-s['start'])/fps
  root=opt.project.resolve()
- root.mkdir(parents=True,exist_ok=False)
- for sub in ['assets','scripts']:(root/sub).mkdir()
- for name in ['studio.py','check.py','scenes.py','rhythm.py','custom.py']:shutil.copyfile(HERE/name,root/'scripts'/name)
- (root/'assets'/'film.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf8')
- (root/'timeline.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf8')
- sound=root/'score.wav'
- if opt.music:
-  subprocess.run(['ffmpeg','-v','error','-i',str(opt.music.resolve()),'-vn','-t',str(total/fps),'-ac','2','-ar','48000','-c:a','pcm_s16le',str(sound)],check=True)
-  with wave.open(str(sound)) as wav:
-   if wav.getnframes()<round(total*48000/fps)-1:sys.exit('Selected music is too short. Supply a mixed track.')
- else:score(sound,shots,fps)
+ with tempfile.TemporaryDirectory() as temp:
+  if opt.music:
+   prepared=Path(temp)/'score.wav'
+   subprocess.run(['ffmpeg','-nostdin','-v','error','-i',str(opt.music.resolve()),'-map','0:a:0','-t',str(total/fps),'-ac','2','-ar','48000','-c:a','pcm_s16le',str(prepared)],check=True)
+   with wave.open(str(prepared)) as wav:
+    if wav.getnframes()<round(total*48000/fps)-1:
+     ap.error(f'音乐只有 {wav.getnframes()/48000:.3f} 秒，成片需要 {total/fps:.3f} 秒。请换曲或用 --seconds 缩短时长。')
+  root.mkdir(parents=True,exist_ok=False)
+  for sub in ['assets','scripts']:(root/sub).mkdir()
+  for name in ['studio.py','check.py','scenes.py','rhythm.py','custom.py']:shutil.copyfile(HERE/name,root/'scripts'/name)
+  for src in (HERE.parent/'assets').glob('*.json'):
+   if src.name in ('ink.json','peaks.json','club.json','retro.json','rain.json'):shutil.copyfile(src,root/'assets'/src.name)
+  (root/'assets'/'film.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf8')
+  (root/'timeline.json').write_text(json.dumps(cfg,ensure_ascii=False,indent=2),encoding='utf8')
+  sound=root/'score.wav'
+  if opt.music:shutil.copyfile(prepared,sound)
+  else:score(sound,shots,fps)
  out=root/'film.mp4';size=f'{w}x{h}'
  cmd=['ffmpeg','-nostdin','-v','error','-f','rawvideo','-pixel_format','rgb24','-video_size',size,'-framerate',str(fps),'-i','pipe:0','-i',str(sound),'-vf','scale=out_color_matrix=bt709,format=yuv420p','-colorspace','bt709','-color_trc','bt709','-color_primaries','bt709','-c:v','libx264','-preset','fast','-crf','16','-c:a','aac','-b:a','256k','-movflags','+faststart',str(out)]
  with subprocess.Popen(cmd,stdin=subprocess.PIPE) as enc:
@@ -152,4 +167,9 @@ def main():
     enc.stdin.write(picture(s['scene'],u,w,h,cfg['palette'],cfg['seed']+j).tobytes())
  if enc.returncode:sys.exit(enc.returncode)
  subprocess.run([sys.executable,str(root/'scripts'/'check.py'),str(out),size,str(fps),str(total),'--sheet',str(root/'sheet.jpg')],check=True)
-if __name__=='__main__':main()
+ print('成片',out)
+ print('改剪分镜',root/'assets'/'film.json')
+if __name__=='__main__':
+ try:main()
+ except (OSError,KeyError,TypeError,ValueError,ZeroDivisionError,subprocess.CalledProcessError) as e:
+  sys.exit('制作未完成，请检查分镜、文件与编码环境。'+str(e))

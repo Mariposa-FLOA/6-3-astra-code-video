@@ -13,7 +13,8 @@
 ## 01　把这句话发给 Codex
 
 ```text
-请安装这个 Skill，检查依赖，再用朱砂折扇渲染一支带声音的样片。
+请安装这个 Skill，按 README 检查依赖，用 start.py 跑通第一支带声样片。
+验片后给我成片和可编辑工程的位置。
 https://github.com/Mariposa-FLOA/6-3-astra-code-video
 ```
 
@@ -53,14 +54,46 @@ git clone https://github.com/Mariposa-FLOA/6-3-astra-code-video.git "$HOME/.code
 
 ## 03　渲染第一支短片
 
-在仓库根目录运行。需要 Python 3.9+、FFmpeg 和 ffprobe。FFmpeg 需支持 libx264 和 AAC。建议在独立 Python 环境安装依赖。
+**第一次用**　需要 Python 3.9 或更新版本，以及命令行可以找到的 FFmpeg 和 ffprobe。请选支持 libx264 和 AAC 的 FFmpeg 完整版。进入仓库根目录，按系统复制一条命令。
+
+**macOS / Linux**
 
 ```sh
-python3 -m pip install -r requirements.txt
-python3 scripts/studio.py outputs/first --preset ink
+python3 start.py --setup
 ```
 
-打开 `outputs/first/film.mp4` 看成片。想改节奏就编辑工程里的 `assets/film.json`，想换自己的画面就从 [雨夜镜头](scripts/custom.py) 开始。每次渲染请使用新的输出目录。
+**Windows PowerShell**
+
+```powershell
+py -3 start.py --setup
+```
+
+首次运行会检查编码器，在仓库内创建独立的 `.venv`，按需联网安装 Pillow，随后生成一支 8 秒带声短片。基础路线不需要 Blender、独立显卡或模型 API 密钥。
+
+**第二次用**　直接运行 `python3 start.py`。脚本自动使用已准备好的环境，按 `outputs/first`、`outputs/first-02` 依次保存，不覆盖已有作品。Windows 将下列命令中的 `python3` 换成 `py -3`。
+
+| 想做什么 | 打开哪个文件 |
+| :--- | :--- |
+| 播放成片、快速检查镜头 | `film.mp4`、`sheet.jpg` |
+| 改每个镜头的时长、颜色和顺序 | `assets/film.json` |
+| 改画面或重新混音 | `scripts/custom.py`、`score.wav` |
+
+想保留原音轨并调整分镜？编辑第一支样片的分镜文件后，在仓库根目录执行下方命令。定制场景代码请在生成的工程目录里运行该工程自己的 `scripts/studio.py`。
+
+```sh
+python3 start.py --spec outputs/first/assets/film.json --music outputs/first/score.wav
+```
+
+<details>
+<summary><strong>环境检查与常见问题</strong></summary>
+
+- 运行 `python3 start.py --doctor` 只检查基础环境。若系统没有 python3，请先安装 Python。Linux 若无法创建虚拟环境，请安装对应的 python3-venv。
+- 找不到 ffmpeg 或 ffprobe 时，先安装 FFmpeg 并把两个程序所在目录加入 PATH，重开终端。已安装 Homebrew 的 Mac 可用 `brew install ffmpeg`。
+- 音乐短于成片时脚本会提示可用时长，用 `--seconds` 缩短或换一段音乐。路径带空格请加双引号。
+- 运行 `python3 start.py --help` 查看参数。想验证改剪与防覆盖行为，可运行 `python3 tests/smoke.py`。
+- 下面的专项脚本需使用带 Pillow 的 Python。可先在 macOS / Linux 执行 `source .venv/bin/activate`，或在 Windows 使用 `.venv\Scripts\python.exe` 代替 python3。
+
+</details>
 
 <details>
 <summary><strong>换风格、做竖屏、用自己的音乐</strong></summary>
@@ -68,10 +101,10 @@ python3 scripts/studio.py outputs/first --preset ink
 把 `track.wav` 换成已剪好的音乐路径。`--snap` 会在原切点附近寻找声音重拍，保持总时长。
 
 ```sh
-python3 scripts/studio.py outputs/hills --preset peaks
-python3 scripts/studio.py outputs/crt --preset retro
-python3 scripts/studio.py outputs/mv --preset club --size 1080x1920 --seconds 15 --music track.wav --snap
-python3 scripts/studio.py outputs/night --spec assets/rain.json
+python3 start.py --out outputs/hills --preset peaks
+python3 start.py --out outputs/crt --preset retro
+python3 start.py --out outputs/mv --preset club --size 1080x1920 --seconds 15 --music track.wav --snap
+python3 start.py --out outputs/night --spec assets/rain.json
 ```
 
 </details>

@@ -16,6 +16,7 @@ for name in ['ffmpeg','ffprobe']+(['bash','clang'] if metal else ['blender']):
  if not shutil.which(name):p.error('missing '+name)
 if metal and sys.platform!='darwin':p.error('Metal requires macOS')
 root=a.output.resolve()
+if root.exists():p.error('目录已存在，请换一个新目录。')
 root.mkdir(parents=True,exist_ok=False)
 (root/'scripts').mkdir()
 for name in ['studio.py','special.py','check.py','sculpture.py','render.sh','runner.m']:

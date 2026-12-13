@@ -2,7 +2,7 @@
 
 用户只需给自然语言。助手从现在的 brief 出发，结合方向笔记，把风格词转成运动、构图、质感和声音。例如“雨夜的重庆，拍一支没有人的香水广告，旧港片质感”可以先让雨线连成江岸楼群，再让橙色窗灯在弧形玻璃里折射，最后一次擦镜才看见瓶身。镜位从水面到斜侧微距，雨声渐变为喷头气声。不能只做一张雨城背景。
 
-先在工作区复制 scripts、assets 和 requirements.txt，进入副本。所有命令都在副本里运行。目标目录必须尚不存在。确认 Python 3.9+、Pillow、含 libx264 和 AAC 的 FFmpeg 及 ffprobe 可用。Windows 可以用 py 代替 python3。需要安装时在隔离环境运行 python3 -m pip install -r requirements.txt。
+先在工作区复制 start.py、scripts、assets 和 requirements.txt，进入副本。所有命令都在副本里运行。目标目录必须尚不存在。确认 Python 3.9+、Pillow、含 libx264 和 AAC 的 FFmpeg 及 ffprobe 可用。Windows 可以用 py 代替 python3。需要安装时运行 python3 start.py --setup --doctor。以下命令使用虚拟环境中的 Python，macOS / Linux 可先执行 source .venv/bin/activate，Windows 可直接用 .venv\Scripts\python.exe。
 
 ## 自定义镜头
 
