@@ -1,0 +1,4 @@
+interface:
+  display_name: "6.3Astra代码视频"
+  short_description: "用一句话定制原创代码短片，也可从匿名案例和六种示例里选方向"
+  default_prompt: "用 $6-3-astra-code-video 根据我描述的题材和风格编写新镜头，自行选择技术，制作带声音的可编辑短片。"

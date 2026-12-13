@@ -1,0 +1,9 @@
+{
+ "name":"朱砂回环", "size":[960,540], "fps":24, "seed":37,
+ "palette":["#F2EADB","#141716","#E7341B"],
+ "shots":[
+  {"scene":"tide","seconds":2.5,"note":146.83,"action":"朱砂从线浪背后升起，遮满镜头"},
+  {"scene":"fan","seconds":2.5,"note":220,"action":"红场打开为旋转的黑白折扇"},
+  {"scene":"orbit","seconds":3,"note":293.66,"action":"扇骨散作轨迹，收成一滴朱砂"}
+ ]
+}

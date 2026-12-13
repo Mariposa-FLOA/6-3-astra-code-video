@@ -1,0 +1,34 @@
+{
+  "name": "频段",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "seed": 37,
+  "palette": [
+    "#FFF2CD",
+    "#12111B",
+    "#FD4428"
+  ],
+  "shots": [
+    {
+      "scene": "press",
+      "seconds": 2.5,
+      "note": 130.81,
+      "action": "字组交错落版"
+    },
+    {
+      "scene": "vinyl",
+      "seconds": 2.5,
+      "note": 98,
+      "action": "唱片扫光"
+    },
+    {
+      "scene": "type",
+      "seconds": 3,
+      "note": 196,
+      "action": "反色回拍"
+    }
+  ]
+}

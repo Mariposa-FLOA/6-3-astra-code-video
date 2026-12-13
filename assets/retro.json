@@ -1,0 +1,34 @@
+{
+  "name": "信号",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "seed": 37,
+  "palette": [
+    "#71F4B3",
+    "#031A18",
+    "#FFA34D"
+  ],
+  "shots": [
+    {
+      "scene": "trace",
+      "seconds": 2.5,
+      "note": 110,
+      "action": "示波器起振"
+    },
+    {
+      "scene": "signal",
+      "seconds": 2.5,
+      "note": 164.81,
+      "action": "终端逐字亮起"
+    },
+    {
+      "scene": "cutoff",
+      "seconds": 3,
+      "note": 55,
+      "action": "信号压缩至熄屏"
+    }
+  ]
+}

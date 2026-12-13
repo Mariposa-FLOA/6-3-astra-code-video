@@ -1,0 +1,34 @@
+{
+  "name": "雾岭",
+  "size": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "seed": 37,
+  "palette": [
+    "#EDE5CD",
+    "#092E32",
+    "#D63215"
+  ],
+  "shots": [
+    {
+      "scene": "mist",
+      "seconds": 2.5,
+      "note": 98,
+      "action": "远山逐层显影"
+    },
+    {
+      "scene": "river",
+      "seconds": 2.5,
+      "note": 146.83,
+      "action": "飞鸟越过山脊"
+    },
+    {
+      "scene": "moon",
+      "seconds": 3,
+      "note": 196,
+      "action": "近岭遮过日轮"
+    }
+  ]
+}

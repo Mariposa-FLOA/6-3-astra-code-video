@@ -1,0 +1,1063 @@
+{"id": "C0001", "category": "发布演示", "topics": ["品牌广告", "镜头叙事"], "tools": [], "subject": "自述式发布片", "seconds": 129.4, "size": [1920, 1080]}
+{"id": "C0002", "category": "视听", "topics": ["光影材质", "声画同步", "声学处理"], "tools": [], "subject": "进球轨迹解说", "seconds": 90, "size": [2160, 1080]}
+{"id": "C0003", "category": "发布演示", "topics": [], "tools": [], "seconds": 76.3, "size": [1920, 1080]}
+{"id": "C0004", "category": "三维", "topics": ["建筑空间", "历史复原"], "tools": ["Blender"], "subject": "滨海浴场复原", "seconds": 60, "size": [3840, 2160]}
+{"id": "C0005", "category": "互动场景", "topics": [], "tools": [], "subject": "建筑拆解", "seconds": 56.7, "size": [3022, 1586]}
+{"id": "C0006", "category": "多元实验", "topics": [], "tools": [], "seconds": 1375.9, "size": [3840, 2160]}
+{"id": "C0007", "category": "发布演示", "topics": [], "tools": [], "seconds": 48.7, "size": [1920, 1080]}
+{"id": "C0008", "category": "互动场景", "topics": ["海洋水下"], "tools": [], "subject": "水下漫游", "seconds": 30, "size": [1920, 1080]}
+{"id": "C0009", "category": "视听", "topics": ["声学处理", "镜头叙事"], "tools": [], "seconds": 74.5, "size": [1920, 1080]}
+{"id": "C0010", "category": "视听", "topics": ["光影材质"], "tools": [], "subject": "夸张合成风", "seconds": 60, "size": [1080, 1920]}
+{"id": "C0011", "category": "互动场景", "topics": ["城市夜景", "机械交通", "镜头叙事"], "tools": [], "subject": "赛道追拍", "seconds": 75, "size": [1920, 1080]}
+{"id": "C0012", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1920]}
+{"id": "C0013", "category": "视听", "topics": ["建筑空间", "历史复原", "镜头叙事"], "tools": ["Blender"], "subject": "玻璃穹顶复原", "seconds": 60, "size": [3840, 1608]}
+{"id": "C0014", "category": "多元实验", "topics": ["科幻想象", "镜头叙事"], "tools": [], "subject": "科幻舱室", "seconds": 172, "size": [3840, 2160]}
+{"id": "C0015", "category": "工程", "topics": ["声学处理", "程序动画"], "tools": ["ARM assembly"], "subject": "64KiB视听实验", "seconds": 38.4, "size": [1280, 720]}
+{"id": "C0016", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0017", "category": "工程", "topics": [], "tools": ["C++"], "seconds": 18.5, "size": [1920, 2400]}
+{"id": "C0018", "category": "发布演示", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0019", "category": "视听", "topics": [], "tools": [], "subject": "演奏逐音标注", "seconds": 278.6, "size": [1920, 1080]}
+{"id": "C0020", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1504]}
+{"id": "C0021", "category": "视听", "topics": [], "tools": [], "seconds": 19, "size": [1080, 1080]}
+{"id": "C0022", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0023", "category": "互动场景", "topics": [], "tools": ["Three.js", "Blender"], "seconds": 55.5, "size": [2560, 1440]}
+{"id": "C0024", "category": "三维", "topics": ["声学处理"], "tools": [], "seconds": 62.5, "size": [1800, 1272]}
+{"id": "C0025", "category": "互动场景", "topics": ["城市夜景"], "tools": ["Python", "Blender", "Three.js"], "seconds": 42.7, "size": [2560, 1440]}
+{"id": "C0026", "category": "视听", "topics": [], "tools": ["Three.js"], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0027", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 150.8, "size": [3840, 2160]}
+{"id": "C0028", "category": "视听", "topics": ["声学处理"], "tools": [], "subject": "手机录音修复", "seconds": 19.2, "size": [960, 960]}
+{"id": "C0029", "category": "互动场景", "topics": ["城市夜景"], "tools": ["Blender (Python)", "three.js"], "subject": "滨海小城", "seconds": 120, "size": [1920, 1080]}
+{"id": "C0030", "category": "对照实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0031", "category": "三维", "topics": [], "tools": [], "seconds": 72.1, "size": [3420, 1974]}
+{"id": "C0032", "category": "视听", "topics": ["海洋水下", "液态玻璃", "动物运动", "程序动画"], "tools": [], "subject": "猫与玻璃杯", "seconds": 26.5, "size": [1920, 1080]}
+{"id": "C0033", "category": "互动场景", "topics": [], "tools": [], "seconds": 13.2, "size": [1280, 720]}
+{"id": "C0034", "category": "视听", "topics": ["声学处理", "镜头叙事"], "tools": [], "seconds": 28.1, "size": [1920, 1080]}
+{"id": "C0035", "category": "多元实验", "topics": [], "tools": [], "seconds": 13.3, "size": [1920, 1080]}
+{"id": "C0036", "category": "视听", "topics": [], "tools": [], "seconds": 59, "size": [1312, 1024]}
+{"id": "C0037", "category": "视听", "topics": [], "tools": [], "seconds": 26, "size": [1920, 1080]}
+{"id": "C0038", "category": "三维", "topics": ["城市夜景", "空间模拟"], "tools": [], "subject": "地铁线路模拟", "seconds": 53, "size": [3840, 1800]}
+{"id": "C0039", "category": "对照实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1952]}
+{"id": "C0040", "category": "视听", "topics": ["声画同步", "声学处理"], "tools": [], "seconds": 40.5, "size": [1920, 1080]}
+{"id": "C0041", "category": "三维", "topics": ["海洋水下", "空间模拟"], "tools": [], "seconds": 50.1, "size": [1920, 1080]}
+{"id": "C0042", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 76, "size": [1920, 1080]}
+{"id": "C0043", "category": "多元实验", "topics": ["液态玻璃"], "tools": [], "subject": "液态玻璃界面", "seconds": 15, "size": [2880, 2160]}
+{"id": "C0044", "category": "互动场景", "topics": [], "tools": [], "seconds": 50.9, "size": [2560, 1440]}
+{"id": "C0045", "category": "对照实验", "topics": [], "tools": ["Motion"], "seconds": 78, "size": [1920, 1080]}
+{"id": "C0046", "category": "三维", "topics": [], "tools": [], "seconds": 38.5, "size": [1280, 720]}
+{"id": "C0047", "category": "三维", "topics": ["空间模拟"], "tools": [], "seconds": 120, "size": [1920, 1080]}
+{"id": "C0048", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0049", "category": "视听", "topics": [], "tools": [], "seconds": 86.6, "size": [1366, 768]}
+{"id": "C0050", "category": "视听", "topics": ["声画同步"], "tools": [], "subject": "旋律驱动剪辑", "seconds": 150.8, "size": [3840, 2160]}
+{"id": "C0051", "category": "对照实验", "topics": [], "tools": [], "seconds": 31.1, "size": [1080, 1920]}
+{"id": "C0052", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0053", "category": "视听", "topics": ["声学处理"], "tools": ["Higgsfield"], "seconds": 24.4, "size": [1440, 1080]}
+{"id": "C0054", "category": "多元实验", "topics": [], "tools": [], "seconds": 54.5, "size": [1290, 678]}
+{"id": "C0055", "category": "多元实验", "topics": [], "tools": [], "seconds": 36, "size": [2560, 1080]}
+{"id": "C0056", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0057", "category": "自动化", "topics": [], "tools": [], "seconds": 16.5, "size": [1897, 1061]}
+{"id": "C0058", "category": "视听", "topics": [], "tools": ["Suno"], "seconds": 242.6, "size": [1920, 1080]}
+{"id": "C0059", "category": "视听", "topics": [], "tools": [], "seconds": 54, "size": [1920, 1080]}
+{"id": "C0060", "category": "多元实验", "topics": [], "tools": [], "seconds": 24, "size": [1920, 1080]}
+{"id": "C0061", "category": "多元实验", "topics": [], "tools": [], "seconds": 79.5, "size": [1920, 1080]}
+{"id": "C0062", "category": "对照实验", "topics": [], "tools": [], "seconds": 12, "size": [1920, 1080]}
+{"id": "C0063", "category": "视听", "topics": ["镜头叙事"], "tools": [], "seconds": 66, "size": [2880, 1440]}
+{"id": "C0064", "category": "视听", "topics": [], "tools": [], "seconds": 12.4, "size": [1280, 720]}
+{"id": "C0065", "category": "视听", "topics": ["品牌广告"], "tools": [], "subject": "品牌全案", "seconds": 48, "size": [1080, 1350]}
+{"id": "C0066", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 76.1, "size": [1920, 1080]}
+{"id": "C0067", "category": "视听", "topics": [], "tools": [], "seconds": 50.4, "size": [3840, 2804]}
+{"id": "C0068", "category": "多元实验", "topics": [], "tools": [], "seconds": 12, "size": [1920, 1080]}
+{"id": "C0069", "category": "视听", "topics": ["声画同步"], "tools": [], "seconds": 135.3, "size": [1920, 1080]}
+{"id": "C0070", "category": "视听", "topics": [], "tools": [], "seconds": 107, "size": [1920, 1080]}
+{"id": "C0071", "category": "对照实验", "topics": [], "tools": [], "seconds": 26.4, "size": [1440, 1796]}
+{"id": "C0072", "category": "自动化", "topics": [], "tools": ["DaVinci Resolve"], "seconds": 44, "size": [1920, 1080]}
+{"id": "C0073", "category": "对照实验", "topics": [], "tools": ["Backplane"], "seconds": 68.9, "size": [1080, 1080]}
+{"id": "C0074", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0075", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [3840, 2160]}
+{"id": "C0076", "category": "视听", "topics": ["声画同步"], "tools": [], "seconds": 71.5, "size": [3840, 2160]}
+{"id": "C0077", "category": "视听", "topics": [], "tools": [], "seconds": 28.1, "size": [1440, 1080]}
+{"id": "C0078", "category": "视听", "topics": [], "tools": [], "seconds": 11, "size": [1920, 1080]}
+{"id": "C0079", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 74.5, "size": [1895, 1058]}
+{"id": "C0080", "category": "界面", "topics": [], "tools": [], "seconds": 42.9, "size": [3014, 1714]}
+{"id": "C0081", "category": "视觉设计", "topics": [], "tools": [], "seconds": 60, "size": [3840, 2160]}
+{"id": "C0082", "category": "界面", "topics": ["动态排版"], "tools": [], "seconds": 15, "size": [1920, 1080]}
+{"id": "C0083", "category": "三维", "topics": ["粒子流体", "光影材质", "声画同步", "声学处理"], "tools": [], "seconds": 58, "size": [3840, 1600]}
+{"id": "C0084", "category": "视听", "topics": [], "tools": [], "seconds": 12, "size": [3840, 2160]}
+{"id": "C0085", "category": "视听", "topics": ["声画同步", "声学处理"], "tools": ["LilyPond"], "seconds": 67.1, "size": [1920, 1080]}
+{"id": "C0086", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 31.3, "size": [1080, 1200]}
+{"id": "C0087", "category": "三维", "topics": ["镜头叙事"], "tools": [], "seconds": 28, "size": [1440, 810]}
+{"id": "C0088", "category": "三维", "topics": ["水墨山水"], "tools": ["Nano Banana 3", "Blender", "Codex"], "seconds": 30, "size": [2560, 1072]}
+{"id": "C0089", "category": "多元实验", "topics": ["镜头叙事"], "tools": [], "seconds": 32, "size": [3840, 1920]}
+{"id": "C0090", "category": "互动场景", "topics": ["复古像素"], "tools": [], "seconds": 30, "size": [2560, 1440]}
+{"id": "C0091", "category": "对照实验", "topics": [], "tools": [], "seconds": 25, "size": [1440, 1796]}
+{"id": "C0092", "category": "对照实验", "topics": [], "tools": [], "seconds": 37.6, "size": [1440, 1796]}
+{"id": "C0093", "category": "对照实验", "topics": [], "tools": [], "seconds": 28, "size": [1280, 1568]}
+{"id": "C0094", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0095", "category": "工程", "topics": ["镜头叙事"], "tools": ["C++"], "seconds": 120, "size": [2076, 1080]}
+{"id": "C0096", "category": "三维", "topics": [], "tools": [], "seconds": 9.1, "size": [1920, 1080]}
+{"id": "C0097", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0098", "category": "视听", "topics": [], "tools": [], "seconds": 129.4, "size": [1920, 1080]}
+{"id": "C0099", "category": "对照实验", "topics": [], "tools": [], "seconds": 42, "size": [1080, 1920]}
+{"id": "C0100", "category": "对照实验", "topics": [], "tools": [], "seconds": 27.5, "size": [1920, 1080]}
+{"id": "C0101", "category": "多元实验", "topics": [], "tools": [], "seconds": 50, "size": [1080, 1304]}
+{"id": "C0102", "category": "视听", "topics": [], "tools": ["Google Flow", "Nano Banana 2", "Veo Lite"], "seconds": 24, "size": [1280, 1440]}
+{"id": "C0103", "category": "多元实验", "topics": [], "tools": [], "seconds": 18, "size": [1280, 1600]}
+{"id": "C0104", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0105", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0106", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 5.7, "size": [3024, 1536]}
+{"id": "C0107", "category": "视听", "topics": [], "tools": [], "seconds": 18.3, "size": [1374, 1046]}
+{"id": "C0108", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 90, "size": [1920, 1080]}
+{"id": "C0109", "category": "三维", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0110", "category": "对照实验", "topics": ["粒子流体", "光影材质"], "tools": [], "seconds": 19, "size": [1600, 1080]}
+{"id": "C0111", "category": "对照实验", "topics": [], "tools": [], "seconds": 65, "size": [2560, 2880]}
+{"id": "C0112", "category": "多元实验", "topics": [], "tools": [], "seconds": 29.2, "size": [2560, 1440]}
+{"id": "C0113", "category": "视听", "topics": ["光影材质"], "tools": [], "seconds": 40, "size": [4096, 1716]}
+{"id": "C0114", "category": "视听", "topics": [], "tools": [], "seconds": 64, "size": [1920, 1080]}
+{"id": "C0115", "category": "互动场景", "topics": ["建筑空间"], "tools": ["Blender", "Three.js"], "seconds": 120, "size": [1920, 1080]}
+{"id": "C0116", "category": "对照实验", "topics": [], "tools": [], "seconds": 29.5, "size": [1440, 1796]}
+{"id": "C0117", "category": "界面", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0118", "category": "视听", "topics": [], "tools": [], "seconds": 17.9, "size": [2622, 1206]}
+{"id": "C0119", "category": "视听", "topics": [], "tools": ["Python"], "seconds": 75, "size": [1920, 1080]}
+{"id": "C0120", "category": "视听", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 325.5, "size": [1920, 1080]}
+{"id": "C0121", "category": "视听", "topics": ["程序动画"], "tools": [], "seconds": 20, "size": [1920, 864]}
+{"id": "C0122", "category": "对照实验", "topics": [], "tools": [], "seconds": 24, "size": [1440, 1796]}
+{"id": "C0123", "category": "三维", "topics": [], "tools": ["Codex"], "seconds": 25.2, "size": [898, 730]}
+{"id": "C0124", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0125", "category": "三维", "topics": ["建筑空间", "光影材质"], "tools": ["Blender", "Higgsfield"], "seconds": 20, "size": [1440, 1080]}
+{"id": "C0126", "category": "三维", "topics": [], "tools": [], "seconds": 24, "size": [1280, 1568]}
+{"id": "C0127", "category": "视听", "topics": [], "tools": [], "seconds": 243.6, "size": [1920, 1080]}
+{"id": "C0128", "category": "界面", "topics": [], "tools": [], "seconds": 46.4, "size": [1570, 1080]}
+{"id": "C0129", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1504]}
+{"id": "C0130", "category": "互动场景", "topics": [], "tools": [], "seconds": 33, "size": [1440, 1080]}
+{"id": "C0131", "category": "对照实验", "topics": ["水墨山水"], "tools": [], "seconds": 58.5, "size": [1440, 1796]}
+{"id": "C0132", "category": "界面", "topics": [], "tools": [], "seconds": 124.4, "size": [1920, 1080]}
+{"id": "C0133", "category": "视听", "topics": [], "tools": ["HyperFrames"], "seconds": 60.1, "size": [1920, 1080]}
+{"id": "C0134", "category": "三维", "topics": ["建筑空间", "光影材质"], "tools": ["Blender"], "seconds": 6.4, "size": [1920, 1080]}
+{"id": "C0135", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1280, 532]}
+{"id": "C0136", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 146, "size": [1920, 1080]}
+{"id": "C0137", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1416]}
+{"id": "C0138", "category": "互动场景", "topics": [], "tools": [], "seconds": 46, "size": [3840, 2160]}
+{"id": "C0139", "category": "三维", "topics": [], "tools": ["Tripo"], "seconds": 20, "size": [2560, 1440]}
+{"id": "C0140", "category": "工程", "topics": ["水墨山水"], "tools": [], "seconds": 20, "size": [3840, 2160]}
+{"id": "C0141", "category": "互动场景", "topics": [], "tools": [], "seconds": 25.2, "size": [1782, 1080]}
+{"id": "C0142", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 89.5, "size": [1280, 720]}
+{"id": "C0143", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0144", "category": "视听", "topics": [], "tools": ["YMM4"], "seconds": 42.1, "size": [1920, 1080]}
+{"id": "C0145", "category": "自动化", "topics": ["空间模拟"], "tools": [], "seconds": 17.1, "size": [3370, 2160]}
+{"id": "C0146", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1440, 1620]}
+{"id": "C0147", "category": "互动场景", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 8, "size": [1920, 1080]}
+{"id": "C0148", "category": "视觉设计", "topics": ["科幻想象"], "tools": [], "seconds": 26.1, "size": [1440, 810]}
+{"id": "C0149", "category": "对照实验", "topics": [], "tools": [], "seconds": 130.6, "size": [1920, 1080]}
+{"id": "C0150", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 18.1, "size": [1920, 1080]}
+{"id": "C0151", "category": "视听", "topics": ["品牌广告"], "tools": ["Seedance 2.5"], "seconds": 85.1, "size": [1920, 1080]}
+{"id": "C0152", "category": "对照实验", "topics": [], "tools": [], "seconds": 12, "size": [1920, 960]}
+{"id": "C0153", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 10, "size": [1280, 720]}
+{"id": "C0154", "category": "三维", "topics": [], "tools": [], "seconds": 65.2, "size": [1920, 1080]}
+{"id": "C0155", "category": "三维", "topics": [], "tools": [], "seconds": 30.7, "size": [1920, 1080]}
+{"id": "C0156", "category": "界面", "topics": [], "tools": [], "seconds": 28, "size": [1280, 640]}
+{"id": "C0157", "category": "视听", "topics": [], "tools": [], "seconds": 90, "size": [3840, 2160]}
+{"id": "C0158", "category": "对照实验", "topics": ["液态玻璃"], "tools": ["Three.js"], "seconds": 30, "size": [1080, 1216]}
+{"id": "C0159", "category": "发布演示", "topics": [], "tools": [], "seconds": 2577.9, "size": [1920, 1080]}
+{"id": "C0160", "category": "多元实验", "topics": [], "tools": [], "seconds": 49, "size": [3840, 2160]}
+{"id": "C0161", "category": "对照实验", "topics": [], "tools": ["Three.js"], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0162", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 69.8, "size": [1920, 1080]}
+{"id": "C0163", "category": "界面", "topics": [], "tools": [], "seconds": 25, "size": [1440, 1796]}
+{"id": "C0164", "category": "视听", "topics": ["声画同步"], "tools": [], "seconds": 163.8, "size": [1920, 1080]}
+{"id": "C0165", "category": "视听", "topics": [], "tools": ["Tripo"], "seconds": 20, "size": [2560, 1440]}
+{"id": "C0166", "category": "多元实验", "topics": [], "tools": [], "seconds": 45, "size": [1920, 1200]}
+{"id": "C0167", "category": "对照实验", "topics": ["光影材质", "声学处理"], "tools": [], "seconds": 123.6, "size": [3840, 2160]}
+{"id": "C0168", "category": "视听", "topics": [], "tools": [], "seconds": 14.7, "size": [1500, 1300]}
+{"id": "C0169", "category": "对照实验", "topics": [], "tools": [], "seconds": 86.9, "size": [2730, 1892]}
+{"id": "C0170", "category": "对照实验", "topics": [], "tools": [], "seconds": 19, "size": [1600, 1080]}
+{"id": "C0171", "category": "对照实验", "topics": [], "tools": [], "seconds": 18, "size": [1280, 1600]}
+{"id": "C0172", "category": "自动化", "topics": [], "tools": [], "seconds": 73.1, "size": [1920, 1080]}
+{"id": "C0173", "category": "互动场景", "topics": [], "tools": [], "seconds": 120, "size": [1920, 1080]}
+{"id": "C0174", "category": "视觉设计", "topics": [], "tools": [], "seconds": 46, "size": [1920, 1080]}
+{"id": "C0175", "category": "三维", "topics": ["科学可视化"], "tools": [], "seconds": 20, "size": [1440, 1620]}
+{"id": "C0176", "category": "界面", "topics": [], "tools": ["Nano Banana 3"], "seconds": 34.5, "size": [1280, 720]}
+{"id": "C0177", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1408]}
+{"id": "C0178", "category": "三维", "topics": [], "tools": [], "seconds": 23.8, "size": [1080, 1080]}
+{"id": "C0179", "category": "多元实验", "topics": [], "tools": [], "seconds": 26.3, "size": [1440, 1796]}
+{"id": "C0180", "category": "互动场景", "topics": [], "tools": [], "seconds": 60, "size": [2560, 1440]}
+{"id": "C0181", "category": "视觉设计", "topics": [], "tools": ["Microsoft Paint"], "seconds": 286.5, "size": [1920, 1080]}
+{"id": "C0182", "category": "多元实验", "topics": [], "tools": [], "seconds": 16, "size": [1280, 720]}
+{"id": "C0183", "category": "互动场景", "topics": [], "tools": [], "seconds": 79.2, "size": [1920, 1080]}
+{"id": "C0184", "category": "三维", "topics": [], "tools": [], "seconds": 25, "size": [1080, 1920]}
+{"id": "C0185", "category": "视听", "topics": ["科幻想象"], "tools": [], "seconds": 38, "size": [1920, 1080]}
+{"id": "C0186", "category": "对照实验", "topics": [], "tools": [], "seconds": 11.7, "size": [1280, 720]}
+{"id": "C0187", "category": "三维", "topics": ["城市夜景"], "tools": ["Codex"], "seconds": 40, "size": [1920, 1080]}
+{"id": "C0188", "category": "视听", "topics": [], "tools": ["LilyPond"], "seconds": 199.4, "size": [1920, 1080]}
+{"id": "C0189", "category": "对照实验", "topics": ["镜头叙事"], "tools": ["Three.js"], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0190", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1280, 1620]}
+{"id": "C0191", "category": "对照实验", "topics": ["建筑空间", "光影材质"], "tools": ["Blender"], "seconds": 12, "size": [1920, 1080]}
+{"id": "C0192", "category": "三维", "topics": ["程序动画", "交互体验"], "tools": [], "seconds": 126, "size": [1920, 1080]}
+{"id": "C0193", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1416]}
+{"id": "C0194", "category": "多元实验", "topics": [], "tools": [], "seconds": 27.8, "size": [1920, 816]}
+{"id": "C0195", "category": "三维", "topics": ["光影材质"], "tools": ["CUDA"], "seconds": 28, "size": [7680, 4320]}
+{"id": "C0196", "category": "三维", "topics": ["镜头叙事"], "tools": [], "seconds": 468, "size": [1920, 1080]}
+{"id": "C0197", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1280, 1592]}
+{"id": "C0198", "category": "互动场景", "topics": ["空间模拟"], "tools": [], "seconds": 90, "size": [1920, 1080]}
+{"id": "C0199", "category": "三维", "topics": [], "tools": [], "seconds": 10.8, "size": [1920, 1080]}
+{"id": "C0200", "category": "多元实验", "topics": [], "tools": [], "seconds": 23.8, "size": [1440, 1620]}
+{"id": "C0201", "category": "视听", "topics": [], "tools": [], "seconds": 88, "size": [1920, 1080]}
+{"id": "C0202", "category": "多元实验", "topics": [], "tools": [], "seconds": 68.9, "size": [1080, 1920]}
+{"id": "C0203", "category": "视听", "topics": [], "tools": [], "seconds": 24, "size": [3840, 2160]}
+{"id": "C0204", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 56.5, "size": [1440, 1440]}
+{"id": "C0205", "category": "三维", "topics": [], "tools": ["JetBrains Air", "Three.js"], "seconds": 35.7, "size": [2226, 1440]}
+{"id": "C0206", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 32, "size": [1920, 1080]}
+{"id": "C0207", "category": "三维", "topics": ["光影材质"], "tools": [], "seconds": 11.2, "size": [2362, 1568]}
+{"id": "C0208", "category": "多元实验", "topics": [], "tools": [], "seconds": 2.8, "size": [1280, 1884]}
+{"id": "C0209", "category": "多元实验", "topics": [], "tools": [], "seconds": 25.6, "size": [1684, 982]}
+{"id": "C0210", "category": "多元实验", "topics": [], "tools": [], "seconds": 64.6, "size": [1570, 1080]}
+{"id": "C0211", "category": "对照实验", "topics": [], "tools": [], "seconds": 15.2, "size": [1280, 650]}
+{"id": "C0212", "category": "对照实验", "topics": [], "tools": [], "seconds": 17.9, "size": [2160, 3840]}
+{"id": "C0213", "category": "三维", "topics": [], "tools": [], "seconds": 14, "size": [1920, 1080]}
+{"id": "C0214", "category": "发布演示", "topics": ["声学处理"], "tools": [], "seconds": 28.4, "size": [1204, 1080]}
+{"id": "C0215", "category": "三维", "topics": ["城市夜景"], "tools": ["Higgsfield"], "seconds": 24.9, "size": [1440, 1080]}
+{"id": "C0216", "category": "自动化", "topics": [], "tools": [], "seconds": 8.5, "size": [3486, 2160]}
+{"id": "C0217", "category": "对照实验", "topics": [], "tools": [], "seconds": 24.8, "size": [1080, 1350]}
+{"id": "C0218", "category": "视听", "topics": [], "tools": [], "seconds": 78.3, "size": [1080, 1350]}
+{"id": "C0219", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 12.1, "size": [1920, 1080]}
+{"id": "C0220", "category": "互动场景", "topics": ["机械交通", "声画同步"], "tools": ["Codex", "Mapbox"], "seconds": 62.6, "size": [1920, 1080]}
+{"id": "C0221", "category": "界面", "topics": [], "tools": [], "seconds": 14, "size": [1920, 1080]}
+{"id": "C0222", "category": "互动场景", "topics": [], "tools": [], "seconds": 41.1, "size": [1280, 720]}
+{"id": "C0223", "category": "视听", "topics": [], "tools": [], "seconds": 129.4, "size": [1920, 1080]}
+{"id": "C0224", "category": "多元实验", "topics": [], "tools": [], "seconds": 18, "size": [1280, 1664]}
+{"id": "C0225", "category": "视听", "topics": [], "tools": ["Python", "LilyPond"], "seconds": 103.8, "size": [1920, 1080]}
+{"id": "C0226", "category": "视听", "topics": [], "tools": [], "seconds": 48.5, "size": [1800, 1080]}
+{"id": "C0227", "category": "三维", "topics": ["建筑空间"], "tools": ["Higgsfield"], "seconds": 22.5, "size": [1440, 1080]}
+{"id": "C0228", "category": "多元实验", "topics": [], "tools": [], "seconds": 11.9, "size": [1996, 670]}
+{"id": "C0229", "category": "三维", "topics": [], "tools": [], "seconds": 15, "size": [1920, 1080]}
+{"id": "C0230", "category": "互动场景", "topics": [], "tools": ["Tripo"], "seconds": 20, "size": [2560, 1440]}
+{"id": "C0231", "category": "视听", "topics": [], "tools": [], "seconds": 37.8, "size": [1920, 1080]}
+{"id": "C0232", "category": "对照实验", "topics": [], "tools": [], "seconds": 25, "size": [1080, 1920]}
+{"id": "C0233", "category": "视听", "topics": [], "tools": [], "seconds": 39, "size": [1920, 1080]}
+{"id": "C0234", "category": "互动场景", "topics": [], "tools": [], "seconds": 48, "size": [3840, 2160]}
+{"id": "C0235", "category": "视听", "topics": ["程序动画"], "tools": ["Blender", "ElevenLabs"], "seconds": 646, "size": [1920, 1080]}
+{"id": "C0236", "category": "对照实验", "topics": [], "tools": [], "seconds": 15.9, "size": [2160, 3840]}
+{"id": "C0237", "category": "视听", "topics": ["声画同步"], "tools": ["Suno"], "seconds": 51.9, "size": [3840, 2160]}
+{"id": "C0238", "category": "多元实验", "topics": [], "tools": [], "seconds": 18, "size": [1280, 720]}
+{"id": "C0239", "category": "三维", "topics": ["光影材质"], "tools": ["Higgsfield"], "seconds": 22.4, "size": [1440, 1080]}
+{"id": "C0240", "category": "多元实验", "topics": [], "tools": [], "seconds": 10, "size": [1920, 1080]}
+{"id": "C0241", "category": "多元实验", "topics": [], "tools": [], "seconds": 22.8, "size": [3840, 2160]}
+{"id": "C0242", "category": "互动场景", "topics": [], "tools": ["Codex"], "seconds": 10, "size": [1920, 1080]}
+{"id": "C0243", "category": "对照实验", "topics": [], "tools": [], "seconds": 31.3, "size": [1440, 1796]}
+{"id": "C0244", "category": "对照实验", "topics": ["海洋水下"], "tools": [], "seconds": 25, "size": [1600, 900]}
+{"id": "C0245", "category": "多元实验", "topics": [], "tools": [], "seconds": 24, "size": [1920, 1080]}
+{"id": "C0246", "category": "视听", "topics": ["声学处理", "镜头叙事"], "tools": [], "seconds": 38.5, "size": [1080, 1920]}
+{"id": "C0247", "category": "自动化", "topics": [], "tools": [], "seconds": 49, "size": [1920, 1080]}
+{"id": "C0248", "category": "多元实验", "topics": [], "tools": [], "seconds": 19, "size": [2560, 1440]}
+{"id": "C0249", "category": "对照实验", "topics": [], "tools": [], "seconds": 25, "size": [3840, 3840]}
+{"id": "C0250", "category": "视听", "topics": [], "tools": [], "seconds": 16, "size": [1920, 1080]}
+{"id": "C0251", "category": "视觉设计", "topics": [], "tools": ["Microsoft Paint"], "seconds": 12.2, "size": [1920, 1080]}
+{"id": "C0252", "category": "多元实验", "topics": [], "tools": [], "seconds": 12, "size": [1920, 1080]}
+{"id": "C0253", "category": "三维", "topics": ["城市夜景", "光影材质"], "tools": [], "seconds": 40, "size": [1080, 1350]}
+{"id": "C0254", "category": "视听", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0255", "category": "科普", "topics": [], "tools": ["LilyPond"], "seconds": 41.8, "size": [1920, 1080]}
+{"id": "C0256", "category": "三维", "topics": ["程序动画"], "tools": [], "seconds": 15, "size": [1920, 1080]}
+{"id": "C0257", "category": "自动化", "topics": [], "tools": ["NereoMCP"], "seconds": 48.7, "size": [1080, 1920]}
+{"id": "C0258", "category": "互动场景", "topics": [], "tools": [], "seconds": 76, "size": [1920, 1080]}
+{"id": "C0259", "category": "三维", "topics": [], "tools": [], "seconds": 22, "size": [1080, 1080]}
+{"id": "C0260", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 24, "size": [1920, 1080]}
+{"id": "C0261", "category": "视听", "topics": ["科学可视化"], "tools": ["Higgsfield"], "seconds": 24.7, "size": [1440, 1080]}
+{"id": "C0262", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1408]}
+{"id": "C0263", "category": "视听", "topics": [], "tools": [], "seconds": 60, "size": [1080, 1920]}
+{"id": "C0264", "category": "视听", "topics": [], "tools": [], "seconds": 35.9, "size": [1920, 948]}
+{"id": "C0265", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1408]}
+{"id": "C0266", "category": "视觉设计", "topics": ["声画同步", "科幻想象", "镜头叙事"], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0267", "category": "多元实验", "topics": [], "tools": [], "seconds": 100.5, "size": [1920, 1080]}
+{"id": "C0268", "category": "多元实验", "topics": [], "tools": [], "seconds": 17.4, "size": [1290, 716]}
+{"id": "C0269", "category": "对照实验", "topics": [], "tools": [], "seconds": 80.2, "size": [1920, 1080]}
+{"id": "C0270", "category": "视听", "topics": ["声画同步"], "tools": [], "seconds": 108.8, "size": [1920, 1080]}
+{"id": "C0271", "category": "互动场景", "topics": [], "tools": ["Tripo"], "seconds": 20, "size": [2560, 1440]}
+{"id": "C0272", "category": "界面", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0273", "category": "视听", "topics": [], "tools": [], "seconds": 24.8, "size": [1080, 1080]}
+{"id": "C0274", "category": "多元实验", "topics": [], "tools": [], "seconds": 14.3, "size": [1200, 810]}
+{"id": "C0275", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1408]}
+{"id": "C0276", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0277", "category": "对照实验", "topics": ["光影材质", "声学处理"], "tools": [], "seconds": 18.2, "size": [1700, 1080]}
+{"id": "C0278", "category": "对照实验", "topics": [], "tools": [], "seconds": 700, "size": [1280, 720]}
+{"id": "C0279", "category": "视听", "topics": [], "tools": [], "seconds": 10, "size": [1080, 1350]}
+{"id": "C0280", "category": "对照实验", "topics": [], "tools": [], "seconds": 21.4, "size": [1674, 1960]}
+{"id": "C0281", "category": "对照实验", "topics": [], "tools": ["Tripo"], "seconds": 29.3, "size": [1440, 1796]}
+{"id": "C0282", "category": "互动场景", "topics": ["光影材质"], "tools": [], "seconds": 39, "size": [1080, 1920]}
+{"id": "C0283", "category": "对照实验", "topics": [], "tools": [], "seconds": 15, "size": [678, 536]}
+{"id": "C0284", "category": "三维", "topics": ["光影材质"], "tools": ["fframes"], "seconds": 36, "size": [1920, 1080]}
+{"id": "C0285", "category": "视听", "topics": ["空间模拟"], "tools": [], "seconds": 25, "size": [1920, 1080]}
+{"id": "C0286", "category": "三维", "topics": [], "tools": ["Tripo"], "seconds": 30, "size": [2560, 1440]}
+{"id": "C0287", "category": "互动场景", "topics": [], "tools": [], "seconds": 23.1, "size": [3840, 1668]}
+{"id": "C0288", "category": "对照实验", "topics": ["城市夜景"], "tools": [], "seconds": 25, "size": [1920, 1080]}
+{"id": "C0289", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0290", "category": "视听", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 6.5, "size": [1280, 536]}
+{"id": "C0291", "category": "视听", "topics": [], "tools": [], "seconds": 13, "size": [1080, 1216]}
+{"id": "C0292", "category": "视听", "topics": [], "tools": [], "seconds": 1125.6, "size": [1920, 1080]}
+{"id": "C0293", "category": "视听", "topics": ["动态排版"], "tools": [], "seconds": 29.7, "size": [3680, 2392]}
+{"id": "C0294", "category": "多元实验", "topics": [], "tools": [], "seconds": 5.1, "size": [1672, 960]}
+{"id": "C0295", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1280, 1440]}
+{"id": "C0296", "category": "互动场景", "topics": [], "tools": ["Three.js"], "seconds": 15, "size": [1080, 1412]}
+{"id": "C0297", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1440, 1080]}
+{"id": "C0298", "category": "多元实验", "topics": [], "tools": [], "seconds": 8.3, "size": [1080, 1350]}
+{"id": "C0299", "category": "三维", "topics": ["科幻想象", "镜头叙事"], "tools": ["JavaScript", "Three.js", "WebGL 2"], "seconds": 48, "size": [1080, 1350]}
+{"id": "C0300", "category": "多元实验", "topics": [], "tools": [], "seconds": 15, "size": [1440, 960]}
+{"id": "C0301", "category": "视听", "topics": ["声学处理", "镜头叙事"], "tools": [], "seconds": 28, "size": [1872, 1360]}
+{"id": "C0302", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1080]}
+{"id": "C0303", "category": "对照实验", "topics": ["科幻想象"], "tools": [], "seconds": 26, "size": [1280, 1568]}
+{"id": "C0304", "category": "三维", "topics": [], "tools": ["Blender"], "seconds": 25, "size": [1080, 1350]}
+{"id": "C0305", "category": "视听", "topics": ["动物运动"], "tools": [], "seconds": 6, "size": [2048, 1024]}
+{"id": "C0306", "category": "界面", "topics": [], "tools": [], "seconds": 35.6, "size": [1280, 960]}
+{"id": "C0307", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1416]}
+{"id": "C0308", "category": "工程", "topics": [], "tools": [], "seconds": 25, "size": [3840, 1920]}
+{"id": "C0309", "category": "视听", "topics": [], "tools": [], "seconds": 5.9, "size": [3840, 2160]}
+{"id": "C0310", "category": "三维", "topics": ["镜头叙事"], "tools": [], "seconds": 27, "size": [3840, 1620]}
+{"id": "C0311", "category": "多元实验", "topics": [], "tools": [], "seconds": 16, "size": [1280, 720]}
+{"id": "C0312", "category": "数据可视化", "topics": ["程序动画"], "tools": [], "seconds": 45, "size": [1920, 1080]}
+{"id": "C0313", "category": "三维", "topics": [], "tools": [], "seconds": 20, "size": [718, 910]}
+{"id": "C0314", "category": "三维", "topics": ["光影材质", "动态排版"], "tools": [], "seconds": 30, "size": [1280, 720]}
+{"id": "C0315", "category": "界面", "topics": [], "tools": [], "seconds": 115.9, "size": [1920, 1080]}
+{"id": "C0316", "category": "互动场景", "topics": [], "tools": ["Codex", "fal", "Blender"], "seconds": 43.3, "size": [1920, 1080]}
+{"id": "C0317", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0318", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1504]}
+{"id": "C0319", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0320", "category": "界面", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0321", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0322", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0323", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0324", "category": "界面", "topics": [], "tools": [], "seconds": 5.3, "size": [2160, 3840]}
+{"id": "C0325", "category": "视听", "topics": [], "tools": [], "seconds": 18, "size": [1080, 1350]}
+{"id": "C0326", "category": "三维", "topics": [], "tools": [], "seconds": 14, "size": [1280, 720]}
+{"id": "C0327", "category": "对照实验", "topics": [], "tools": [], "seconds": 32, "size": [1200, 1200]}
+{"id": "C0328", "category": "三维", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0329", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 54, "size": [3840, 2160]}
+{"id": "C0330", "category": "视听", "topics": ["镜头叙事"], "tools": ["GPT Image"], "seconds": 18, "size": [1920, 1080]}
+{"id": "C0331", "category": "视觉设计", "topics": ["程序动画"], "tools": ["Codex"], "seconds": 15, "size": [1920, 2280]}
+{"id": "C0332", "category": "对照实验", "topics": [], "tools": [], "seconds": 24, "size": [720, 898]}
+{"id": "C0333", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [2560, 1440]}
+{"id": "C0334", "category": "对照实验", "topics": ["机械交通"], "tools": [], "seconds": 25, "size": [1920, 2160]}
+{"id": "C0335", "category": "对照实验", "topics": [], "tools": ["Blender"], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0336", "category": "三维", "topics": ["城市夜景", "光影材质"], "tools": [], "seconds": 40, "size": [1080, 1350]}
+{"id": "C0337", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0338", "category": "视听", "topics": [], "tools": ["Three.js"], "seconds": 16.8, "size": [1280, 800]}
+{"id": "C0339", "category": "视听", "topics": [], "tools": [], "seconds": 68, "size": [1920, 960]}
+{"id": "C0340", "category": "视听", "topics": ["镜头叙事"], "tools": ["Higgsfield"], "seconds": 60, "size": [1440, 1080]}
+{"id": "C0341", "category": "发布演示", "topics": [], "tools": [], "seconds": 60.1, "size": [3440, 1927]}
+{"id": "C0342", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1280, 1440]}
+{"id": "C0343", "category": "对照实验", "topics": [], "tools": [], "seconds": 24, "size": [720, 882]}
+{"id": "C0344", "category": "多元实验", "topics": ["海洋水下"], "tools": [], "seconds": 13, "size": [1280, 720]}
+{"id": "C0345", "category": "视听", "topics": [], "tools": ["Pause"], "seconds": 71.3, "size": [1920, 1080]}
+{"id": "C0346", "category": "视觉设计", "topics": ["光影材质"], "tools": ["Codex"], "seconds": 12, "size": [1600, 2072]}
+{"id": "C0347", "category": "多元实验", "topics": [], "tools": [], "seconds": 10.1, "size": [2160, 2880]}
+{"id": "C0348", "category": "视听", "topics": [], "tools": [], "seconds": 43.8, "size": [1080, 1920]}
+{"id": "C0349", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 116, "size": [1920, 1080]}
+{"id": "C0350", "category": "对照实验", "topics": [], "tools": ["Three.js"], "seconds": 52.4, "size": [1200, 1200]}
+{"id": "C0351", "category": "多元实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0352", "category": "发布演示", "topics": ["复古像素"], "tools": [], "seconds": 20.6, "size": [1320, 2268]}
+{"id": "C0353", "category": "三维", "topics": [], "tools": [], "seconds": 26, "size": [1440, 810]}
+{"id": "C0354", "category": "视觉设计", "topics": ["程序动画"], "tools": [], "seconds": 55, "size": [2560, 1200]}
+{"id": "C0355", "category": "发布演示", "topics": [], "tools": [], "seconds": 129.6, "size": [1920, 1080]}
+{"id": "C0356", "category": "互动场景", "topics": [], "tools": [], "seconds": 60, "size": [3840, 2160]}
+{"id": "C0357", "category": "对照实验", "topics": [], "tools": [], "seconds": 50, "size": [1080, 1350]}
+{"id": "C0358", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0359", "category": "视觉设计", "topics": ["声画同步", "程序动画"], "tools": [], "seconds": 180, "size": [2048, 858]}
+{"id": "C0360", "category": "互动场景", "topics": [], "tools": ["Three.js"], "seconds": 40, "size": [1080, 1080]}
+{"id": "C0361", "category": "三维", "topics": ["海洋水下", "光影材质", "科学可视化"], "tools": [], "seconds": 21, "size": [1440, 1080]}
+{"id": "C0362", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [3840, 2160]}
+{"id": "C0363", "category": "自动化", "topics": [], "tools": [], "seconds": 26, "size": [1920, 1080]}
+{"id": "C0364", "category": "视听", "topics": [], "tools": [], "seconds": 120, "size": [1920, 1080]}
+{"id": "C0365", "category": "对照实验", "topics": [], "tools": [], "seconds": 50, "size": [1080, 1304]}
+{"id": "C0366", "category": "视听", "topics": ["程序动画"], "tools": [], "seconds": 27.2, "size": [1920, 1080]}
+{"id": "C0367", "category": "视听", "topics": [], "tools": [], "seconds": 90, "size": [1920, 1080]}
+{"id": "C0368", "category": "多元实验", "topics": [], "tools": [], "seconds": 12, "size": [1920, 1080]}
+{"id": "C0369", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 21.7, "size": [1920, 1080]}
+{"id": "C0370", "category": "自动化", "topics": [], "tools": [], "seconds": 32, "size": [1080, 1080]}
+{"id": "C0371", "category": "视听", "topics": [], "tools": [], "seconds": 6.6, "size": [1360, 2388]}
+{"id": "C0372", "category": "自动化", "topics": ["空间模拟"], "tools": [], "seconds": 114.4, "size": [1920, 1080]}
+{"id": "C0373", "category": "界面", "topics": [], "tools": [], "seconds": 11.3, "size": [3334, 2160]}
+{"id": "C0374", "category": "工程", "topics": ["品牌广告", "镜头叙事"], "tools": [], "seconds": 15, "size": [1080, 1920]}
+{"id": "C0375", "category": "三维", "topics": [], "tools": ["Higgsfield"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0376", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [2560, 1440]}
+{"id": "C0377", "category": "三维", "topics": ["交互体验"], "tools": ["Three.js"], "seconds": 12, "size": [936, 1128]}
+{"id": "C0378", "category": "三维", "topics": ["建筑空间", "声画同步"], "tools": ["Blender"], "seconds": 50, "size": [1080, 1920]}
+{"id": "C0379", "category": "界面", "topics": [], "tools": [], "seconds": 12.2, "size": [1080, 1920]}
+{"id": "C0380", "category": "三维", "topics": [], "tools": ["Codex", "Three.js"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0381", "category": "对照实验", "topics": [], "tools": [], "seconds": 41.7, "size": [3840, 1668]}
+{"id": "C0382", "category": "视听", "topics": [], "tools": ["ElevenLabs"], "seconds": 65.5, "size": [1080, 1920]}
+{"id": "C0383", "category": "互动场景", "topics": [], "tools": [], "seconds": 39.8, "size": [1920, 948]}
+{"id": "C0384", "category": "三维", "topics": ["城市夜景"], "tools": [], "seconds": 36, "size": [1920, 1080]}
+{"id": "C0385", "category": "多元实验", "topics": [], "tools": [], "seconds": 32, "size": [1080, 1218]}
+{"id": "C0386", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0387", "category": "对照实验", "topics": [], "tools": [], "seconds": 17.3, "size": [2160, 2160]}
+{"id": "C0388", "category": "视听", "topics": [], "tools": [], "seconds": 28, "size": [990, 720]}
+{"id": "C0389", "category": "数据可视化", "topics": [], "tools": [], "seconds": 7.1, "size": [1200, 628]}
+{"id": "C0390", "category": "互动场景", "topics": [], "tools": [], "seconds": 40.2, "size": [3840, 1972]}
+{"id": "C0391", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 80, "size": [2560, 1440]}
+{"id": "C0392", "category": "三维", "topics": ["建筑空间"], "tools": [], "seconds": 24, "size": [1920, 1080]}
+{"id": "C0393", "category": "互动场景", "topics": [], "tools": [], "seconds": 100, "size": [1920, 1080]}
+{"id": "C0394", "category": "视听", "topics": [], "tools": [], "seconds": 26, "size": [1920, 1080]}
+{"id": "C0395", "category": "多元实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0396", "category": "对照实验", "topics": ["光影材质"], "tools": [], "seconds": 17.9, "size": [1920, 2160]}
+{"id": "C0397", "category": "三维", "topics": ["程序动画"], "tools": [], "seconds": 21.4, "size": [1674, 980]}
+{"id": "C0398", "category": "视听", "topics": [], "tools": ["C++"], "seconds": 12.8, "size": [1920, 1080]}
+{"id": "C0399", "category": "多元实验", "topics": [], "tools": [], "seconds": 8.5, "size": [3840, 1668]}
+{"id": "C0400", "category": "对照实验", "topics": [], "tools": [], "seconds": 15, "size": [1920, 1080]}
+{"id": "C0401", "category": "对照实验", "topics": [], "tools": [], "seconds": 8, "size": [1080, 1686]}
+{"id": "C0402", "category": "视听", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0403", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 71.7, "size": [1920, 1080]}
+{"id": "C0404", "category": "视听", "topics": [], "tools": [], "seconds": 177.9, "size": [1280, 720]}
+{"id": "C0405", "category": "互动场景", "topics": [], "tools": [], "seconds": 208.6, "size": [1920, 1080]}
+{"id": "C0406", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0407", "category": "对照实验", "topics": [], "tools": [], "seconds": 19.8, "size": [1080, 1920]}
+{"id": "C0408", "category": "三维", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0409", "category": "三维", "topics": ["复古像素", "声学处理"], "tools": [], "seconds": 16.5, "size": [1920, 1080]}
+{"id": "C0410", "category": "界面", "topics": ["交互体验"], "tools": [], "seconds": 139.2, "size": [1920, 1080]}
+{"id": "C0411", "category": "视觉设计", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0412", "category": "三维", "topics": ["光影材质", "交互体验"], "tools": ["WebGL 2"], "seconds": 26, "size": [1440, 810]}
+{"id": "C0413", "category": "视听", "topics": [], "tools": ["Codex"], "seconds": 102, "size": [1920, 1080]}
+{"id": "C0414", "category": "对照实验", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 42, "size": [1080, 1282]}
+{"id": "C0415", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 25, "size": [1466, 1058]}
+{"id": "C0416", "category": "三维", "topics": [], "tools": [], "seconds": 10, "size": [1080, 1920]}
+{"id": "C0417", "category": "三维", "topics": [], "tools": [], "seconds": 40, "size": [2560, 1440]}
+{"id": "C0418", "category": "互动场景", "topics": [], "tools": [], "seconds": 107, "size": [1302, 1730]}
+{"id": "C0419", "category": "对照实验", "topics": ["光影材质"], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0420", "category": "多元实验", "topics": ["镜头叙事"], "tools": [], "seconds": 64, "size": [2560, 1080]}
+{"id": "C0421", "category": "视听", "topics": ["动态排版"], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0422", "category": "多元实验", "topics": [], "tools": [], "seconds": 24, "size": [1920, 1200]}
+{"id": "C0423", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 30, "size": [1920, 816]}
+{"id": "C0424", "category": "多元实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0425", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [480, 854]}
+{"id": "C0426", "category": "三维", "topics": ["光影材质"], "tools": ["WebGPU"], "seconds": 25, "size": [1920, 1080]}
+{"id": "C0427", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 82.8, "size": [3840, 2160]}
+{"id": "C0428", "category": "对照实验", "topics": [], "tools": [], "seconds": 28, "size": [1280, 1568]}
+{"id": "C0429", "category": "三维", "topics": [], "tools": [], "seconds": 40, "size": [3840, 2160]}
+{"id": "C0430", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [2560, 1440]}
+{"id": "C0431", "category": "视听", "topics": ["光影材质"], "tools": [], "seconds": 10, "size": [1200, 800]}
+{"id": "C0432", "category": "视听", "topics": [], "tools": [], "seconds": 60, "size": [1920, 804]}
+{"id": "C0433", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0434", "category": "三维", "topics": ["机械交通"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0435", "category": "视听", "topics": [], "tools": [], "seconds": 47.5, "size": [1920, 1080]}
+{"id": "C0436", "category": "工程", "topics": ["建筑空间"], "tools": ["Voyager CLI", "Blender", "Voyager Cloud"], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0437", "category": "三维", "topics": ["液态玻璃"], "tools": [], "seconds": 37.8, "size": [1920, 1080]}
+{"id": "C0438", "category": "发布演示", "topics": [], "tools": ["Phoenix"], "seconds": 59.3, "size": [1920, 1080]}
+{"id": "C0439", "category": "对照实验", "topics": [], "tools": [], "seconds": 12, "size": [1080, 1080]}
+{"id": "C0440", "category": "视听", "topics": [], "tools": [], "seconds": 54.5, "size": [1920, 1080]}
+{"id": "C0441", "category": "三维", "topics": ["粒子流体"], "tools": [], "seconds": 42.3, "size": [1614, 1272]}
+{"id": "C0442", "category": "多元实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0443", "category": "视听", "topics": ["声画同步"], "tools": [], "seconds": 54, "size": [1080, 1920]}
+{"id": "C0444", "category": "对照实验", "topics": ["城市夜景"], "tools": [], "seconds": 9.6, "size": [1242, 1512]}
+{"id": "C0445", "category": "对照实验", "topics": [], "tools": [], "seconds": 20.2, "size": [1686, 1956]}
+{"id": "C0446", "category": "对照实验", "topics": ["城市夜景"], "tools": [], "seconds": 28, "size": [1280, 1568]}
+{"id": "C0447", "category": "对照实验", "topics": [], "tools": [], "seconds": 26, "size": [1280, 1568]}
+{"id": "C0448", "category": "三维", "topics": [], "tools": [], "seconds": 133.5, "size": [1920, 1080]}
+{"id": "C0449", "category": "视听", "topics": [], "tools": [], "seconds": 41.7, "size": [1080, 1920]}
+{"id": "C0450", "category": "视听", "topics": ["声画同步", "声学处理"], "tools": [], "seconds": 202.8, "size": [1280, 720]}
+{"id": "C0451", "category": "互动场景", "topics": [], "tools": [], "seconds": 64.7, "size": [2560, 1312]}
+{"id": "C0452", "category": "多元实验", "topics": [], "tools": [], "seconds": 195.2, "size": [3840, 2160]}
+{"id": "C0453", "category": "多元实验", "topics": [], "tools": [], "seconds": 88.6, "size": [1714, 1080]}
+{"id": "C0454", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1920, 644]}
+{"id": "C0455", "category": "三维", "topics": ["光影材质"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0456", "category": "视听", "topics": [], "tools": [], "seconds": 14, "size": [1920, 1080]}
+{"id": "C0457", "category": "互动场景", "topics": ["海洋水下"], "tools": ["PixelLab"], "seconds": 24.3, "size": [960, 960]}
+{"id": "C0458", "category": "视听", "topics": ["声学处理"], "tools": ["Box"], "seconds": 47.2, "size": [1668, 1080]}
+{"id": "C0459", "category": "多元实验", "topics": [], "tools": [], "seconds": 17, "size": [1444, 672]}
+{"id": "C0460", "category": "对照实验", "topics": [], "tools": [], "seconds": 28, "size": [1280, 1568]}
+{"id": "C0461", "category": "互动场景", "topics": [], "tools": [], "seconds": 26, "size": [1440, 810]}
+{"id": "C0462", "category": "对照实验", "topics": [], "tools": [], "seconds": 45.6, "size": [1752, 1796]}
+{"id": "C0463", "category": "三维", "topics": [], "tools": [], "seconds": 9.9, "size": [1920, 1080]}
+{"id": "C0464", "category": "界面", "topics": [], "tools": [], "seconds": 35, "size": [1440, 1800]}
+{"id": "C0465", "category": "三维", "topics": [], "tools": [], "seconds": 26, "size": [1920, 1080]}
+{"id": "C0466", "category": "对照实验", "topics": [], "tools": [], "seconds": 9.8, "size": [1280, 720]}
+{"id": "C0467", "category": "对照实验", "topics": [], "tools": [], "seconds": 19, "size": [1600, 1080]}
+{"id": "C0468", "category": "三维", "topics": ["光影材质", "交互体验"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0469", "category": "视听", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0470", "category": "互动场景", "topics": ["建筑空间"], "tools": ["Three.js"], "seconds": 27, "size": [1920, 1080]}
+{"id": "C0471", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 20, "size": [1080, 1348]}
+{"id": "C0472", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 25, "size": [1080, 1350]}
+{"id": "C0473", "category": "多元实验", "topics": [], "tools": [], "seconds": 120, "size": [756, 1344]}
+{"id": "C0474", "category": "三维", "topics": [], "tools": [], "seconds": 58, "size": [1280, 720]}
+{"id": "C0475", "category": "界面", "topics": ["海洋水下", "机械交通"], "tools": [], "seconds": 77.8, "size": [1280, 720]}
+{"id": "C0476", "category": "互动场景", "topics": [], "tools": [], "seconds": 54.4, "size": [1854, 840]}
+{"id": "C0477", "category": "对照实验", "topics": [], "tools": [], "seconds": 24.2, "size": [1440, 1440]}
+{"id": "C0478", "category": "多元实验", "topics": [], "tools": [], "seconds": 84, "size": [1920, 960]}
+{"id": "C0479", "category": "视听", "topics": [], "tools": [], "seconds": 75, "size": [1920, 1080]}
+{"id": "C0480", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 74.5, "size": [1280, 720]}
+{"id": "C0481", "category": "多元实验", "topics": [], "tools": [], "seconds": 26, "size": [1920, 1080]}
+{"id": "C0482", "category": "三维", "topics": ["光影材质"], "tools": ["Three.js"], "seconds": 42.4, "size": [1920, 1080]}
+{"id": "C0483", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender MCP"], "seconds": 20, "size": [1280, 720]}
+{"id": "C0484", "category": "多元实验", "topics": [], "tools": [], "seconds": 24, "size": [1920, 1080]}
+{"id": "C0485", "category": "三维", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0486", "category": "三维", "topics": ["程序动画"], "tools": ["Three.js"], "seconds": 19.2, "size": [3840, 2160]}
+{"id": "C0487", "category": "多元实验", "topics": [], "tools": [], "seconds": 21.5, "size": [1280, 1620]}
+{"id": "C0488", "category": "三维", "topics": ["建筑空间", "声学处理"], "tools": [], "seconds": 8, "size": [1920, 960]}
+{"id": "C0489", "category": "发布演示", "topics": [], "tools": [], "seconds": 36, "size": [1920, 1080]}
+{"id": "C0490", "category": "对照实验", "topics": [], "tools": ["Minecraft"], "seconds": 47, "size": [1920, 1080]}
+{"id": "C0491", "category": "互动场景", "topics": [], "tools": [], "seconds": 174.5, "size": [1280, 720]}
+{"id": "C0492", "category": "视听", "topics": [], "tools": [], "seconds": 25, "size": [3840, 2160]}
+{"id": "C0493", "category": "视听", "topics": [], "tools": ["Codex", "Kling", "Suno"], "seconds": 66.5, "size": [1248, 1648]}
+{"id": "C0494", "category": "三维", "topics": [], "tools": [], "seconds": 26, "size": [1440, 810]}
+{"id": "C0495", "category": "三维", "topics": ["光影材质", "复古像素"], "tools": [], "seconds": 59.6, "size": [1440, 810]}
+{"id": "C0496", "category": "视觉设计", "topics": [], "tools": [], "seconds": 58.2, "size": [1080, 1350]}
+{"id": "C0497", "category": "三维", "topics": [], "tools": [], "seconds": 24, "size": [1280, 1568]}
+{"id": "C0498", "category": "视听", "topics": [], "tools": [], "seconds": 128.8, "size": [1006, 512]}
+{"id": "C0499", "category": "三维", "topics": [], "tools": [], "seconds": 26, "size": [1440, 810]}
+{"id": "C0500", "category": "三维", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0501", "category": "三维", "topics": [], "tools": [], "seconds": 28.8, "size": [2158, 1338]}
+{"id": "C0502", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0503", "category": "三维", "topics": ["城市夜景"], "tools": [], "seconds": 43.2, "size": [3840, 1668]}
+{"id": "C0504", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 45, "size": [3840, 2160]}
+{"id": "C0505", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0506", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 150.4, "size": [3840, 2160]}
+{"id": "C0507", "category": "互动场景", "topics": [], "tools": [], "seconds": 9.3, "size": [960, 540]}
+{"id": "C0508", "category": "视听", "topics": [], "tools": [], "seconds": 61, "size": [1920, 1080]}
+{"id": "C0509", "category": "视听", "topics": [], "tools": [], "seconds": 39, "size": [1080, 1350]}
+{"id": "C0510", "category": "对照实验", "topics": [], "tools": [], "seconds": 26.1, "size": [1600, 900]}
+{"id": "C0511", "category": "对照实验", "topics": [], "tools": [], "seconds": 12, "size": [1080, 1920]}
+{"id": "C0512", "category": "互动场景", "topics": ["程序动画"], "tools": [], "seconds": 9, "size": [1440, 1080]}
+{"id": "C0513", "category": "对照实验", "topics": [], "tools": [], "seconds": 19.2, "size": [1080, 1350]}
+{"id": "C0514", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0515", "category": "视听", "topics": [], "tools": [], "seconds": 113.8, "size": [1280, 720]}
+{"id": "C0516", "category": "互动场景", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0517", "category": "视觉设计", "topics": ["程序动画"], "tools": [], "seconds": 8.4, "size": [1692, 974]}
+{"id": "C0518", "category": "对照实验", "topics": ["镜头叙事"], "tools": ["Three.js"], "seconds": 24, "size": [1920, 1080]}
+{"id": "C0519", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 24, "size": [720, 720]}
+{"id": "C0520", "category": "视听", "topics": [], "tools": [], "seconds": 120, "size": [1280, 720]}
+{"id": "C0521", "category": "多元实验", "topics": [], "tools": [], "seconds": 4.2, "size": [928, 522]}
+{"id": "C0522", "category": "三维", "topics": [], "tools": [], "seconds": 48, "size": [1920, 2160]}
+{"id": "C0523", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [3840, 2160]}
+{"id": "C0524", "category": "多元实验", "topics": [], "tools": [], "seconds": 46.9, "size": [1706, 946]}
+{"id": "C0525", "category": "数据可视化", "topics": ["程序动画"], "tools": [], "seconds": 14.4, "size": [1032, 476]}
+{"id": "C0526", "category": "多元实验", "topics": [], "tools": [], "seconds": 15, "size": [1280, 720]}
+{"id": "C0527", "category": "三维", "topics": [], "tools": ["Blender"], "seconds": 36, "size": [1920, 1080]}
+{"id": "C0528", "category": "互动场景", "topics": [], "tools": [], "seconds": 89.2, "size": [3840, 2160]}
+{"id": "C0529", "category": "多元实验", "topics": [], "tools": [], "seconds": 26, "size": [1280, 1568]}
+{"id": "C0530", "category": "多元实验", "topics": [], "tools": [], "seconds": 20.8, "size": [1080, 1350]}
+{"id": "C0531", "category": "视听", "topics": [], "tools": [], "seconds": 20, "size": [1200, 1200]}
+{"id": "C0532", "category": "互动场景", "topics": ["声学处理"], "tools": [], "seconds": 74, "size": [1920, 1080]}
+{"id": "C0533", "category": "视听", "topics": ["光影材质"], "tools": [], "seconds": 37.2, "size": [888, 498]}
+{"id": "C0534", "category": "自动化", "topics": [], "tools": ["Atomic Agent Fusion"], "seconds": 39.9, "size": [1384, 1384]}
+{"id": "C0535", "category": "视听", "topics": ["光影材质", "声画同步", "声学处理"], "tools": [], "seconds": 106.9, "size": [1200, 1440]}
+{"id": "C0536", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [3840, 2160]}
+{"id": "C0537", "category": "对照实验", "topics": [], "tools": [], "seconds": 25, "size": [2160, 1920]}
+{"id": "C0538", "category": "视听", "topics": ["光影材质", "镜头叙事"], "tools": ["Codex", "Claude Code", "Midjourney", "Kling", "Antigravity", "Python", "OpenCV", "FFmpeg"], "seconds": 52.5, "size": [1920, 1080]}
+{"id": "C0539", "category": "互动场景", "topics": [], "tools": [], "seconds": 26, "size": [1440, 810]}
+{"id": "C0540", "category": "对照实验", "topics": ["海洋水下", "品牌广告"], "tools": [], "seconds": 10, "size": [1080, 1080]}
+{"id": "C0541", "category": "视听", "topics": ["建筑空间"], "tools": [], "seconds": 56.1, "size": [1582, 944]}
+{"id": "C0542", "category": "互动场景", "topics": ["品牌广告", "交互体验"], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0543", "category": "对照实验", "topics": [], "tools": [], "seconds": 26.1, "size": [1200, 1200]}
+{"id": "C0544", "category": "三维", "topics": [], "tools": [], "seconds": 16.6, "size": [1920, 1080]}
+{"id": "C0545", "category": "多元实验", "topics": [], "tools": [], "seconds": 36, "size": [3840, 1620]}
+{"id": "C0546", "category": "视听", "topics": [], "tools": [], "seconds": 42.7, "size": [1920, 810]}
+{"id": "C0547", "category": "多元实验", "topics": ["海洋水下", "光影材质"], "tools": [], "seconds": 40, "size": [2560, 1440]}
+{"id": "C0548", "category": "三维", "topics": ["程序动画"], "tools": [], "seconds": 64, "size": [1920, 1080]}
+{"id": "C0549", "category": "三维", "topics": ["光影材质", "科学可视化"], "tools": [], "seconds": 46, "size": [1920, 1080]}
+{"id": "C0550", "category": "视听", "topics": ["科学可视化"], "tools": [], "seconds": 109.8, "size": [1920, 1080]}
+{"id": "C0551", "category": "视听", "topics": ["科学可视化"], "tools": [], "seconds": 642.2, "size": [1920, 1080]}
+{"id": "C0552", "category": "视听", "topics": ["程序动画", "镜头叙事"], "tools": [], "seconds": 12, "size": [1920, 1080]}
+{"id": "C0553", "category": "多元实验", "topics": [], "tools": [], "seconds": 213, "size": [1280, 720]}
+{"id": "C0554", "category": "互动场景", "topics": [], "tools": [], "seconds": 15.2, "size": [1920, 1080]}
+{"id": "C0555", "category": "自动化", "topics": [], "tools": [], "seconds": 33.3, "size": [1920, 1080]}
+{"id": "C0556", "category": "三维", "topics": [], "tools": [], "seconds": 120, "size": [1920, 1080]}
+{"id": "C0557", "category": "视听", "topics": [], "tools": [], "seconds": 120.5, "size": [1920, 1080]}
+{"id": "C0558", "category": "视听", "topics": [], "tools": [], "seconds": 48, "size": [1920, 1080]}
+{"id": "C0559", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 16.8, "size": [1920, 1080]}
+{"id": "C0560", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0561", "category": "互动场景", "topics": ["城市夜景", "复古像素"], "tools": [], "seconds": 32, "size": [1552, 1620]}
+{"id": "C0562", "category": "多元实验", "topics": [], "tools": [], "seconds": 30.7, "size": [1860, 1340]}
+{"id": "C0563", "category": "对照实验", "topics": [], "tools": [], "seconds": 50, "size": [1280, 720]}
+{"id": "C0564", "category": "三维", "topics": [], "tools": [], "seconds": 30, "size": [1920, 3240]}
+{"id": "C0565", "category": "对照实验", "topics": [], "tools": [], "seconds": 24.4, "size": [1080, 1350]}
+{"id": "C0566", "category": "三维", "topics": ["程序动画", "科学可视化"], "tools": [], "seconds": 15.3, "size": [1690, 980]}
+{"id": "C0567", "category": "视听", "topics": ["声画同步", "声学处理", "程序动画"], "tools": [], "seconds": 60.1, "size": [1920, 1080]}
+{"id": "C0568", "category": "互动场景", "topics": ["声学处理"], "tools": ["Pipecat", "Deepgram"], "seconds": 28.1, "size": [3456, 2168]}
+{"id": "C0569", "category": "互动场景", "topics": ["交互体验"], "tools": [], "seconds": 28.6, "size": [2220, 1080]}
+{"id": "C0570", "category": "多元实验", "topics": [], "tools": [], "seconds": 51.5, "size": [1920, 816]}
+{"id": "C0571", "category": "多元实验", "topics": [], "tools": [], "seconds": 10, "size": [1080, 1350]}
+{"id": "C0572", "category": "对照实验", "topics": ["镜头叙事"], "tools": [], "seconds": 16.2, "size": [1920, 1080]}
+{"id": "C0573", "category": "多元实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0574", "category": "视听", "topics": ["液态玻璃", "声画同步", "声学处理"], "tools": [], "seconds": 30, "size": [1080, 1350]}
+{"id": "C0575", "category": "三维", "topics": ["光影材质"], "tools": [], "seconds": 42, "size": [1080, 1350]}
+{"id": "C0576", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0577", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 26, "size": [1920, 1080]}
+{"id": "C0578", "category": "视听", "topics": [], "tools": [], "seconds": 10, "size": [1088, 688]}
+{"id": "C0579", "category": "三维", "topics": [], "tools": [], "seconds": 81.7, "size": [2004, 1102]}
+{"id": "C0580", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0581", "category": "对照实验", "topics": ["城市夜景", "光影材质", "声画同步", "镜头叙事"], "tools": [], "seconds": 45, "size": [1920, 1080]}
+{"id": "C0582", "category": "三维", "topics": [], "tools": [], "seconds": 18.8, "size": [1280, 1264]}
+{"id": "C0583", "category": "视听", "topics": [], "tools": [], "seconds": 135, "size": [1920, 1080]}
+{"id": "C0584", "category": "三维", "topics": ["光影材质"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0585", "category": "界面", "topics": [], "tools": [], "seconds": 35.4, "size": [1848, 1200]}
+{"id": "C0586", "category": "视听", "topics": [], "tools": [], "seconds": 28.1, "size": [1280, 720]}
+{"id": "C0587", "category": "数据可视化", "topics": [], "tools": [], "seconds": 22, "size": [1920, 1080]}
+{"id": "C0588", "category": "多元实验", "topics": [], "tools": [], "seconds": 82.5, "size": [1920, 1080]}
+{"id": "C0589", "category": "多元实验", "topics": [], "tools": [], "seconds": 25.2, "size": [1920, 1080]}
+{"id": "C0590", "category": "视听", "topics": ["程序动画"], "tools": [], "seconds": 60, "size": [3840, 2160]}
+{"id": "C0591", "category": "对照实验", "topics": [], "tools": [], "seconds": 41.2, "size": [1848, 834]}
+{"id": "C0592", "category": "多元实验", "topics": [], "tools": [], "seconds": 13, "size": [1920, 1080]}
+{"id": "C0593", "category": "对照实验", "topics": [], "tools": [], "seconds": 49, "size": [1920, 1080]}
+{"id": "C0594", "category": "多元实验", "topics": [], "tools": [], "seconds": 36, "size": [1920, 1080]}
+{"id": "C0595", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 12, "size": [1080, 1350]}
+{"id": "C0596", "category": "对照实验", "topics": [], "tools": ["Three.js"], "seconds": 12, "size": [720, 720]}
+{"id": "C0597", "category": "对照实验", "topics": [], "tools": [], "seconds": 22, "size": [1080, 1350]}
+{"id": "C0598", "category": "多元实验", "topics": [], "tools": [], "seconds": 12.2, "size": [1920, 1080]}
+{"id": "C0599", "category": "视听", "topics": ["交互体验"], "tools": ["Three.js", "WebGL"], "seconds": 121.3, "size": [3840, 2160]}
+{"id": "C0600", "category": "多元实验", "topics": [], "tools": [], "seconds": 22.7, "size": [692, 606]}
+{"id": "C0601", "category": "视听", "topics": [], "tools": [], "seconds": 6.6, "size": [1920, 1080]}
+{"id": "C0602", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0603", "category": "多元实验", "topics": [], "tools": [], "seconds": 108, "size": [1920, 1080]}
+{"id": "C0604", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1504]}
+{"id": "C0605", "category": "多元实验", "topics": [], "tools": [], "seconds": 28.6, "size": [1920, 1064]}
+{"id": "C0606", "category": "多元实验", "topics": [], "tools": [], "seconds": 22, "size": [2048, 1280]}
+{"id": "C0607", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0608", "category": "视听", "topics": ["程序动画", "镜头叙事"], "tools": [], "seconds": 132, "size": [3840, 1608]}
+{"id": "C0609", "category": "视听", "topics": [], "tools": [], "seconds": 120, "size": [1080, 1920]}
+{"id": "C0610", "category": "多元实验", "topics": [], "tools": [], "seconds": 15.4, "size": [1522, 1296]}
+{"id": "C0611", "category": "视觉设计", "topics": ["光影材质"], "tools": [], "seconds": 44, "size": [1920, 1080]}
+{"id": "C0612", "category": "对照实验", "topics": [], "tools": [], "seconds": 25, "size": [1440, 1796]}
+{"id": "C0613", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [3840, 1608]}
+{"id": "C0614", "category": "视听", "topics": [], "tools": [], "seconds": 18, "size": [1920, 1080]}
+{"id": "C0615", "category": "三维", "topics": [], "tools": ["Codex", "Depth Anything V2"], "seconds": 15, "size": [1920, 1080]}
+{"id": "C0616", "category": "视听", "topics": [], "tools": [], "seconds": 42.9, "size": [1280, 720]}
+{"id": "C0617", "category": "视听", "topics": [], "tools": ["HyperFrames"], "seconds": 48.8, "size": [2160, 3840]}
+{"id": "C0618", "category": "三维", "topics": [], "tools": [], "seconds": 33, "size": [1080, 1080]}
+{"id": "C0619", "category": "视觉设计", "topics": [], "tools": [], "seconds": 25, "size": [3760, 2160]}
+{"id": "C0620", "category": "视听", "topics": [], "tools": [], "seconds": 16, "size": [1152, 648]}
+{"id": "C0621", "category": "视听", "topics": ["程序动画"], "tools": [], "seconds": 547.8, "size": [1920, 1080]}
+{"id": "C0622", "category": "多元实验", "topics": [], "tools": [], "seconds": 10, "size": [1920, 1280]}
+{"id": "C0623", "category": "互动场景", "topics": [], "tools": ["Devin", "Blender", "Three.js"], "seconds": 14, "size": [1920, 1080]}
+{"id": "C0624", "category": "界面", "topics": [], "tools": [], "seconds": 29.8, "size": [1600, 1080]}
+{"id": "C0625", "category": "互动场景", "topics": [], "tools": [], "seconds": 86.7, "size": [1920, 1080]}
+{"id": "C0626", "category": "视觉设计", "topics": [], "tools": [], "seconds": 10, "size": [1600, 1200]}
+{"id": "C0627", "category": "对照实验", "topics": ["程序动画"], "tools": [], "seconds": 38, "size": [1920, 1080]}
+{"id": "C0628", "category": "多元实验", "topics": [], "tools": ["tobidas-lite"], "seconds": 56.3, "size": [1920, 1080]}
+{"id": "C0629", "category": "三维", "topics": ["声学处理", "程序动画"], "tools": ["Three.js"], "seconds": 36, "size": [1920, 1080]}
+{"id": "C0630", "category": "多元实验", "topics": ["程序动画", "科幻想象", "镜头叙事"], "tools": [], "seconds": 172, "size": [1920, 1080]}
+{"id": "C0631", "category": "科普", "topics": [], "tools": [], "seconds": 192, "size": [1920, 1080]}
+{"id": "C0632", "category": "视听", "topics": ["海洋水下", "镜头叙事"], "tools": [], "seconds": 54, "size": [3840, 1608]}
+{"id": "C0633", "category": "视听", "topics": [], "tools": [], "seconds": 31.1, "size": [1080, 1920]}
+{"id": "C0634", "category": "三维", "topics": ["光影材质", "空间模拟", "科学可视化", "镜头叙事"], "tools": [], "seconds": 139.6, "size": [1690, 1408]}
+{"id": "C0635", "category": "视听", "topics": [], "tools": [], "seconds": 12, "size": [1920, 1080]}
+{"id": "C0636", "category": "多元实验", "topics": [], "tools": [], "seconds": 45, "size": [1920, 1080]}
+{"id": "C0637", "category": "多元实验", "topics": [], "tools": [], "seconds": 58.5, "size": [1920, 1080]}
+{"id": "C0638", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0639", "category": "视听", "topics": ["建筑空间", "光影材质", "镜头叙事"], "tools": [], "seconds": 24, "size": [2560, 1080]}
+{"id": "C0640", "category": "多元实验", "topics": [], "tools": [], "seconds": 48, "size": [1920, 1080]}
+{"id": "C0641", "category": "多元实验", "topics": ["程序动画"], "tools": [], "seconds": 106.5, "size": [1920, 1080]}
+{"id": "C0642", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 90, "size": [1920, 1080]}
+{"id": "C0643", "category": "多元实验", "topics": [], "tools": [], "seconds": 16.7, "size": [1080, 1350]}
+{"id": "C0644", "category": "多元实验", "topics": [], "tools": [], "seconds": 88, "size": [1920, 1080]}
+{"id": "C0645", "category": "多元实验", "topics": [], "tools": [], "seconds": 13.2, "size": [480, 270]}
+{"id": "C0646", "category": "对照实验", "topics": [], "tools": [], "seconds": 11.3, "size": [1080, 1216]}
+{"id": "C0647", "category": "对照实验", "topics": [], "tools": [], "seconds": 15.1, "size": [3600, 2338]}
+{"id": "C0648", "category": "多元实验", "topics": [], "tools": [], "seconds": 25, "size": [1920, 1080]}
+{"id": "C0649", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 18, "size": [1920, 1080]}
+{"id": "C0650", "category": "多元实验", "topics": [], "tools": [], "seconds": 108, "size": [1920, 1080]}
+{"id": "C0651", "category": "多元实验", "topics": [], "tools": [], "seconds": 26.7, "size": [1206, 2442]}
+{"id": "C0652", "category": "多元实验", "topics": [], "tools": [], "seconds": 31.7, "size": [1920, 1080]}
+{"id": "C0653", "category": "三维", "topics": [], "tools": ["WebGPU"], "seconds": 25, "size": [1280, 720]}
+{"id": "C0654", "category": "多元实验", "topics": [], "tools": [], "seconds": 111.8, "size": [1920, 1080]}
+{"id": "C0655", "category": "三维", "topics": ["建筑空间", "城市夜景", "光影材质"], "tools": ["Blender", "Voyager Cloud"], "seconds": 20, "size": [1920, 816]}
+{"id": "C0656", "category": "多元实验", "topics": [], "tools": [], "seconds": 39.6, "size": [1920, 1080]}
+{"id": "C0657", "category": "自动化", "topics": [], "tools": ["MuJoCo"], "seconds": 19.1, "size": [1204, 644]}
+{"id": "C0658", "category": "对照实验", "topics": [], "tools": [], "seconds": 36, "size": [1920, 1080]}
+{"id": "C0659", "category": "视听", "topics": [], "tools": ["Three.js"], "seconds": 23.4, "size": [1920, 1080]}
+{"id": "C0660", "category": "界面", "topics": [], "tools": [], "seconds": 28, "size": [1920, 1080]}
+{"id": "C0661", "category": "视听", "topics": [], "tools": [], "seconds": 10, "size": [1920, 1080]}
+{"id": "C0662", "category": "视听", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 10.6, "size": [1280, 720]}
+{"id": "C0663", "category": "对照实验", "topics": [], "tools": [], "seconds": 27.8, "size": [1080, 1350]}
+{"id": "C0664", "category": "多元实验", "topics": ["光影材质"], "tools": [], "seconds": 17.8, "size": [1690, 1408]}
+{"id": "C0665", "category": "对照实验", "topics": [], "tools": [], "seconds": 12.9, "size": [2160, 3206]}
+{"id": "C0666", "category": "对照实验", "topics": ["声学处理"], "tools": [], "seconds": 27.5, "size": [1920, 1080]}
+{"id": "C0667", "category": "多元实验", "topics": [], "tools": [], "seconds": 10, "size": [1080, 1350]}
+{"id": "C0668", "category": "多元实验", "topics": ["光影材质"], "tools": [], "seconds": 36.1, "size": [1800, 1200]}
+{"id": "C0669", "category": "三维", "topics": [], "tools": [], "seconds": 28, "size": [1080, 810]}
+{"id": "C0670", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0671", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1504]}
+{"id": "C0672", "category": "多元实验", "topics": [], "tools": [], "seconds": 14.6, "size": [1920, 1080]}
+{"id": "C0673", "category": "视听", "topics": ["光影材质"], "tools": [], "seconds": 42, "size": [1920, 816]}
+{"id": "C0674", "category": "对照实验", "topics": ["动物运动"], "tools": [], "seconds": 26, "size": [1280, 1568]}
+{"id": "C0675", "category": "对照实验", "topics": [], "tools": ["Three.js"], "seconds": 16, "size": [1080, 1350]}
+{"id": "C0676", "category": "三维", "topics": ["动物运动"], "tools": ["Three.js"], "seconds": 19.7, "size": [1440, 664]}
+{"id": "C0677", "category": "三维", "topics": [], "tools": ["Blender"], "seconds": 12.5, "size": [1080, 1350]}
+{"id": "C0678", "category": "多元实验", "topics": ["粒子流体"], "tools": [], "seconds": 10, "size": [1080, 1350]}
+{"id": "C0679", "category": "多元实验", "topics": [], "tools": [], "seconds": 34, "size": [1920, 1080]}
+{"id": "C0680", "category": "互动场景", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0681", "category": "对照实验", "topics": ["镜头叙事"], "tools": [], "seconds": 17.2, "size": [1280, 1440]}
+{"id": "C0682", "category": "多元实验", "topics": [], "tools": [], "seconds": 176, "size": [1920, 1080]}
+{"id": "C0683", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 44, "size": [3840, 1632]}
+{"id": "C0684", "category": "界面", "topics": [], "tools": [], "seconds": 161, "size": [1920, 1080]}
+{"id": "C0685", "category": "多元实验", "topics": [], "tools": [], "seconds": 505.2, "size": [1920, 1080]}
+{"id": "C0686", "category": "视觉设计", "topics": ["建筑空间"], "tools": ["Three.js", "WebGL"], "seconds": 75.3, "size": [1384, 1080]}
+{"id": "C0687", "category": "视听", "topics": [], "tools": ["Blender"], "seconds": 30, "size": [1080, 1920]}
+{"id": "C0688", "category": "互动场景", "topics": [], "tools": ["Codex"], "seconds": 10, "size": [1920, 1080]}
+{"id": "C0689", "category": "多元实验", "topics": ["海洋水下", "液态玻璃"], "tools": [], "seconds": 30, "size": [3840, 2160]}
+{"id": "C0690", "category": "视听", "topics": [], "tools": [], "seconds": 4, "size": [1280, 720]}
+{"id": "C0691", "category": "视觉设计", "topics": [], "tools": [], "seconds": 180, "size": [1920, 1080]}
+{"id": "C0692", "category": "自动化", "topics": ["品牌广告", "空间模拟"], "tools": [], "seconds": 14.1, "size": [1920, 1080]}
+{"id": "C0693", "category": "多元实验", "topics": [], "tools": [], "seconds": 15, "size": [1920, 2160]}
+{"id": "C0694", "category": "多元实验", "topics": [], "tools": [], "seconds": 50.2, "size": [3840, 1668]}
+{"id": "C0695", "category": "视听", "topics": ["声画同步", "程序动画", "镜头叙事"], "tools": [], "seconds": 45, "size": [1920, 1080]}
+{"id": "C0696", "category": "多元实验", "topics": ["程序动画", "科幻想象"], "tools": [], "seconds": 124, "size": [1920, 816]}
+{"id": "C0697", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 60, "size": [2400, 1080]}
+{"id": "C0698", "category": "互动场景", "topics": [], "tools": [], "seconds": 120, "size": [1280, 720]}
+{"id": "C0699", "category": "对照实验", "topics": ["液态玻璃", "光影材质"], "tools": [], "seconds": 16, "size": [1080, 1560]}
+{"id": "C0700", "category": "多元实验", "topics": [], "tools": [], "seconds": 83, "size": [1920, 1080]}
+{"id": "C0701", "category": "互动场景", "topics": [], "tools": ["Minecraft"], "seconds": 29, "size": [1080, 1080]}
+{"id": "C0702", "category": "互动场景", "topics": ["复古像素", "声画同步", "声学处理"], "tools": [], "seconds": 48, "size": [1920, 1080]}
+{"id": "C0703", "category": "互动场景", "topics": [], "tools": [], "seconds": 80.2, "size": [1920, 1080]}
+{"id": "C0704", "category": "多元实验", "topics": [], "tools": [], "seconds": 25.7, "size": [640, 360]}
+{"id": "C0705", "category": "多元实验", "topics": [], "tools": [], "seconds": 11.3, "size": [1080, 1216]}
+{"id": "C0706", "category": "对照实验", "topics": [], "tools": [], "seconds": 9, "size": [1560, 864]}
+{"id": "C0707", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0708", "category": "视听", "topics": ["城市夜景"], "tools": ["ChatGPT Work"], "seconds": 18, "size": [1920, 1080]}
+{"id": "C0709", "category": "对照实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0710", "category": "视听", "topics": [], "tools": [], "seconds": 21.6, "size": [2160, 2160]}
+{"id": "C0711", "category": "对照实验", "topics": [], "tools": [], "seconds": 50, "size": [1152, 1440]}
+{"id": "C0712", "category": "多元实验", "topics": [], "tools": [], "seconds": 25, "size": [1080, 1350]}
+{"id": "C0713", "category": "三维", "topics": ["海洋水下"], "tools": ["Three.js"], "seconds": 90, "size": [1920, 1080]}
+{"id": "C0714", "category": "三维", "topics": ["建筑空间", "海洋水下", "光影材质"], "tools": [], "seconds": 59.1, "size": [2880, 1800]}
+{"id": "C0715", "category": "多元实验", "topics": [], "tools": [], "seconds": 62, "size": [3840, 2160]}
+{"id": "C0716", "category": "三维", "topics": ["粒子流体", "光影材质"], "tools": ["WebGPU"], "seconds": 20, "size": [1440, 900]}
+{"id": "C0717", "category": "三维", "topics": ["建筑空间", "复古像素"], "tools": [], "seconds": 13.5, "size": [1920, 2400]}
+{"id": "C0718", "category": "对照实验", "topics": ["历史复原"], "tools": [], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0719", "category": "多元实验", "topics": [], "tools": [], "seconds": 26, "size": [1280, 720]}
+{"id": "C0720", "category": "对照实验", "topics": [], "tools": [], "seconds": 22, "size": [1080, 1350]}
+{"id": "C0721", "category": "多元实验", "topics": [], "tools": [], "seconds": 33.3, "size": [1920, 1080]}
+{"id": "C0722", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0723", "category": "数据可视化", "topics": [], "tools": [], "seconds": 27, "size": [1080, 1350]}
+{"id": "C0724", "category": "对照实验", "topics": ["光影材质"], "tools": [], "seconds": 25, "size": [1152, 1440]}
+{"id": "C0725", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0726", "category": "多元实验", "topics": [], "tools": [], "seconds": 12.7, "size": [2342, 1612]}
+{"id": "C0727", "category": "多元实验", "topics": [], "tools": [], "seconds": 10, "size": [848, 1008]}
+{"id": "C0728", "category": "对照实验", "topics": [], "tools": [], "seconds": 22, "size": [1080, 1350]}
+{"id": "C0729", "category": "多元实验", "topics": [], "tools": [], "seconds": 5.1, "size": [2100, 1272]}
+{"id": "C0730", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 62.1, "size": [1920, 1080]}
+{"id": "C0731", "category": "互动场景", "topics": [], "tools": [], "seconds": 50.1, "size": [1280, 720]}
+{"id": "C0732", "category": "互动场景", "topics": [], "tools": [], "seconds": 64.7, "size": [1280, 582]}
+{"id": "C0733", "category": "多元实验", "topics": [], "tools": [], "seconds": 34, "size": [1920, 1080]}
+{"id": "C0734", "category": "视听", "topics": ["光影材质"], "tools": ["WebGPU"], "seconds": 25, "size": [1280, 720]}
+{"id": "C0735", "category": "科普", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0736", "category": "视听", "topics": [], "tools": [], "seconds": 15, "size": [1080, 1920]}
+{"id": "C0737", "category": "多元实验", "topics": ["程序动画"], "tools": [], "seconds": 29.7, "size": [1280, 720]}
+{"id": "C0738", "category": "视听", "topics": [], "tools": [], "seconds": 28, "size": [1080, 1350]}
+{"id": "C0739", "category": "视听", "topics": [], "tools": [], "seconds": 15.2, "size": [1566, 962]}
+{"id": "C0740", "category": "视听", "topics": [], "tools": ["Codex", "Metal", "NumPy", "SciPy", "OpenCV", "FFmpeg"], "seconds": 25, "size": [1920, 1080]}
+{"id": "C0741", "category": "视听", "topics": ["声学处理"], "tools": ["Higgsfield"], "seconds": 24.7, "size": [1440, 1080]}
+{"id": "C0742", "category": "三维", "topics": ["建筑空间", "液态玻璃", "光影材质"], "tools": ["Blender"], "seconds": 60, "size": [3840, 2160]}
+{"id": "C0743", "category": "自动化", "topics": ["镜头叙事"], "tools": [], "seconds": 90, "size": [1920, 1080]}
+{"id": "C0744", "category": "多元实验", "topics": [], "tools": [], "seconds": 78.5, "size": [1920, 1080]}
+{"id": "C0745", "category": "多元实验", "topics": [], "tools": [], "seconds": 116.6, "size": [1280, 720]}
+{"id": "C0746", "category": "多元实验", "topics": [], "tools": ["Motion"], "seconds": 16, "size": [1920, 1080]}
+{"id": "C0747", "category": "多元实验", "topics": [], "tools": [], "seconds": 58, "size": [1190, 680]}
+{"id": "C0748", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0749", "category": "对照实验", "topics": [], "tools": [], "seconds": 5, "size": [2880, 2160]}
+{"id": "C0750", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 14.2, "size": [1864, 1716]}
+{"id": "C0751", "category": "互动场景", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0752", "category": "多元实验", "topics": [], "tools": [], "seconds": 15.4, "size": [1152, 1440]}
+{"id": "C0753", "category": "三维", "topics": ["粒子流体"], "tools": ["Three.js"], "seconds": 12, "size": [1080, 1216]}
+{"id": "C0754", "category": "对照实验", "topics": [], "tools": [], "seconds": 16, "size": [1440, 960]}
+{"id": "C0755", "category": "多元实验", "topics": [], "tools": ["Seedance 2.5"], "seconds": 30, "size": [1276, 720]}
+{"id": "C0756", "category": "三维", "topics": [], "tools": [], "seconds": 46.3, "size": [3456, 1744]}
+{"id": "C0757", "category": "多元实验", "topics": [], "tools": [], "seconds": 34, "size": [1448, 612]}
+{"id": "C0758", "category": "互动场景", "topics": [], "tools": [], "seconds": 40, "size": [1920, 1080]}
+{"id": "C0759", "category": "自动化", "topics": ["镜头叙事"], "tools": [], "seconds": 56, "size": [1280, 720]}
+{"id": "C0760", "category": "视听", "topics": ["建筑空间", "光影材质", "声画同步", "声学处理"], "tools": ["Blender"], "seconds": 63, "size": [1920, 840]}
+{"id": "C0761", "category": "互动场景", "topics": [], "tools": [], "seconds": 48.6, "size": [1920, 1080]}
+{"id": "C0762", "category": "三维", "topics": ["建筑空间", "科学可视化"], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0763", "category": "对照实验", "topics": [], "tools": [], "seconds": 60, "size": [1080, 1080]}
+{"id": "C0764", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [3840, 1608]}
+{"id": "C0765", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1920]}
+{"id": "C0766", "category": "多元实验", "topics": [], "tools": ["Rork"], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0767", "category": "互动场景", "topics": ["科学可视化"], "tools": [], "seconds": 56.7, "size": [3022, 1586]}
+{"id": "C0768", "category": "多元实验", "topics": [], "tools": [], "seconds": 34.1, "size": [1920, 1080]}
+{"id": "C0769", "category": "视听", "topics": [], "tools": ["Codex CLI"], "seconds": 12, "size": [1080, 1350]}
+{"id": "C0770", "category": "互动场景", "topics": ["镜头叙事"], "tools": ["Unreal Engine", "Tripo Studio"], "seconds": 14, "size": [1920, 1080]}
+{"id": "C0771", "category": "视听", "topics": ["动态排版"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0772", "category": "视听", "topics": ["交互体验"], "tools": ["WebGL2"], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0773", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0774", "category": "视听", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0775", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 3240]}
+{"id": "C0776", "category": "视听", "topics": [], "tools": [], "seconds": 14, "size": [1280, 720]}
+{"id": "C0777", "category": "视听", "topics": [], "tools": [], "seconds": 130.5, "size": [720, 1280]}
+{"id": "C0778", "category": "三维", "topics": [], "tools": [], "seconds": 25, "size": [1080, 1350]}
+{"id": "C0779", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0780", "category": "界面", "topics": [], "tools": [], "seconds": 7.2, "size": [3840, 2160]}
+{"id": "C0781", "category": "多元实验", "topics": [], "tools": [], "seconds": 16, "size": [1280, 720]}
+{"id": "C0782", "category": "多元实验", "topics": [], "tools": [], "seconds": 64.3, "size": [1080, 1350]}
+{"id": "C0783", "category": "界面", "topics": [], "tools": [], "seconds": 24.2, "size": [1920, 1080]}
+{"id": "C0784", "category": "三维", "topics": ["光影材质", "声画同步", "声学处理", "程序动画", "镜头叙事"], "tools": [], "seconds": 36, "size": [1280, 540]}
+{"id": "C0785", "category": "三维", "topics": ["建筑空间"], "tools": ["Three.js"], "seconds": 42, "size": [960, 540]}
+{"id": "C0786", "category": "互动场景", "topics": [], "tools": [], "seconds": 56.7, "size": [3022, 1586]}
+{"id": "C0787", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1280, 720]}
+{"id": "C0788", "category": "多元实验", "topics": [], "tools": [], "seconds": 6.4, "size": [720, 852]}
+{"id": "C0789", "category": "视听", "topics": ["建筑空间", "声画同步"], "tools": ["Blender", "fal", "Suno"], "seconds": 40.4, "size": [864, 1080]}
+{"id": "C0790", "category": "对照实验", "topics": [], "tools": [], "seconds": 16, "size": [1080, 1348]}
+{"id": "C0791", "category": "视听", "topics": ["声学处理"], "tools": ["Three.js"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0792", "category": "互动场景", "topics": [], "tools": ["WebGL"], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0793", "category": "视听", "topics": [], "tools": ["Magnific", "HappyWan"], "seconds": 45, "size": [1080, 1920]}
+{"id": "C0794", "category": "多元实验", "topics": ["程序动画"], "tools": [], "seconds": 6.8, "size": [884, 1920]}
+{"id": "C0795", "category": "多元实验", "topics": [], "tools": [], "seconds": 22, "size": [1920, 1080]}
+{"id": "C0796", "category": "视听", "topics": ["复古像素", "声画同步"], "tools": ["Voice Memos", "ChatGPT"], "seconds": 33, "size": [1080, 1080]}
+{"id": "C0797", "category": "视听", "topics": ["光影材质", "镜头叙事"], "tools": [], "seconds": 50, "size": [1920, 1080]}
+{"id": "C0798", "category": "对照实验", "topics": [], "tools": [], "seconds": 11.3, "size": [1080, 1216]}
+{"id": "C0799", "category": "视听", "topics": [], "tools": [], "seconds": 48.7, "size": [1280, 720]}
+{"id": "C0800", "category": "视听", "topics": [], "tools": [], "seconds": 44.6, "size": [2048, 1152]}
+{"id": "C0801", "category": "三维", "topics": ["建筑空间", "光影材质"], "tools": ["Blender"], "seconds": 10.6, "size": [1624, 1400]}
+{"id": "C0802", "category": "三维", "topics": ["交互体验"], "tools": ["Three.js", "WebGL"], "seconds": 28.5, "size": [1440, 1080]}
+{"id": "C0803", "category": "界面", "topics": [], "tools": [], "seconds": 28, "size": [1080, 1920]}
+{"id": "C0804", "category": "对照实验", "topics": [], "tools": ["Three.js"], "seconds": 52.4, "size": [1200, 1200]}
+{"id": "C0805", "category": "视听", "topics": [], "tools": ["Spawn"], "seconds": 43.4, "size": [1920, 1080]}
+{"id": "C0806", "category": "多元实验", "topics": [], "tools": [], "seconds": 8.1, "size": [720, 942]}
+{"id": "C0807", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0808", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [2160, 1080]}
+{"id": "C0809", "category": "多元实验", "topics": ["城市夜景"], "tools": [], "seconds": 68, "size": [1920, 1080]}
+{"id": "C0810", "category": "三维", "topics": ["光影材质"], "tools": ["Higgsfield"], "seconds": 21, "size": [1440, 1080]}
+{"id": "C0811", "category": "界面", "topics": [], "tools": ["Codex", "Claude Code", "Gemini CLI", "Expo"], "seconds": 26.4, "size": [1080, 1350]}
+{"id": "C0812", "category": "互动场景", "topics": [], "tools": ["ChatGPT Sites"], "seconds": 55.3, "size": [2940, 1734]}
+{"id": "C0813", "category": "视听", "topics": [], "tools": [], "seconds": 31, "size": [1920, 816]}
+{"id": "C0814", "category": "多元实验", "topics": [], "tools": [], "seconds": 16, "size": [960, 540]}
+{"id": "C0815", "category": "多元实验", "topics": [], "tools": [], "seconds": 16, "size": [1080, 1216]}
+{"id": "C0816", "category": "视听", "topics": ["程序动画"], "tools": [], "seconds": 16.5, "size": [1920, 1080]}
+{"id": "C0817", "category": "视听", "topics": ["光影材质"], "tools": ["Three.js"], "seconds": 45, "size": [1280, 720]}
+{"id": "C0818", "category": "互动场景", "topics": ["光影材质", "复古像素"], "tools": [], "seconds": 10, "size": [1440, 900]}
+{"id": "C0819", "category": "多元实验", "topics": [], "tools": [], "seconds": 49.1, "size": [1920, 2304]}
+{"id": "C0820", "category": "三维", "topics": ["建筑空间", "光影材质"], "tools": ["Blender", "Voyager Cloud"], "seconds": 15, "size": [1920, 816]}
+{"id": "C0821", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0822", "category": "科普", "topics": ["镜头叙事"], "tools": [], "seconds": 230, "size": [3840, 2160]}
+{"id": "C0823", "category": "视听", "topics": [], "tools": [], "seconds": 34, "size": [3840, 2160]}
+{"id": "C0824", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 20, "size": [1024, 768]}
+{"id": "C0825", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0826", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1920]}
+{"id": "C0827", "category": "互动场景", "topics": [], "tools": ["Unreal Engine", "Tripo Studio", "GameLens", "Forja"], "seconds": 27.5, "size": [1920, 1080]}
+{"id": "C0828", "category": "视听", "topics": [], "tools": [], "seconds": 61, "size": [1920, 1080]}
+{"id": "C0829", "category": "自动化", "topics": [], "tools": ["Runway MCP"], "seconds": 120, "size": [960, 540]}
+{"id": "C0830", "category": "对照实验", "topics": [], "tools": [], "seconds": 20.2, "size": [1686, 1956]}
+{"id": "C0831", "category": "视听", "topics": [], "tools": [], "seconds": 6, "size": [704, 1280]}
+{"id": "C0832", "category": "视听", "topics": [], "tools": [], "seconds": 22.5, "size": [1920, 1080]}
+{"id": "C0833", "category": "视听", "topics": ["光影材质", "品牌广告"], "tools": ["ChatGPT"], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0834", "category": "三维", "topics": ["程序动画"], "tools": [], "seconds": 15, "size": [1920, 1080]}
+{"id": "C0835", "category": "对照实验", "topics": ["交互体验"], "tools": ["WebGL"], "seconds": 15.5, "size": [1080, 1560]}
+{"id": "C0836", "category": "视听", "topics": [], "tools": [], "seconds": 25, "size": [1080, 1920]}
+{"id": "C0837", "category": "三维", "topics": [], "tools": [], "seconds": 16.6, "size": [3840, 2160]}
+{"id": "C0838", "category": "三维", "topics": [], "tools": ["E2B"], "seconds": 30, "size": [1280, 720]}
+{"id": "C0839", "category": "视听", "topics": [], "tools": [], "seconds": 15, "size": [1920, 1080]}
+{"id": "C0840", "category": "多元实验", "topics": [], "tools": [], "seconds": 345.2, "size": [1920, 1012]}
+{"id": "C0841", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0842", "category": "视听", "topics": ["建筑空间", "光影材质"], "tools": ["Blender"], "seconds": 10, "size": [1920, 1080]}
+{"id": "C0843", "category": "三维", "topics": [], "tools": ["Higgsfield"], "seconds": 21, "size": [1440, 1080]}
+{"id": "C0844", "category": "视听", "topics": [], "tools": [], "seconds": 129.5, "size": [1920, 1080]}
+{"id": "C0845", "category": "三维", "topics": ["交互体验"], "tools": [], "seconds": 27.8, "size": [1280, 1568]}
+{"id": "C0846", "category": "视听", "topics": [], "tools": [], "seconds": 60, "size": [1080, 1920]}
+{"id": "C0847", "category": "多元实验", "topics": [], "tools": [], "seconds": 18.9, "size": [1920, 1080]}
+{"id": "C0848", "category": "对照实验", "topics": [], "tools": [], "seconds": 24, "size": [1080, 1350]}
+{"id": "C0849", "category": "多元实验", "topics": [], "tools": [], "seconds": 133, "size": [1920, 1080]}
+{"id": "C0850", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 28.6, "size": [1920, 1736]}
+{"id": "C0851", "category": "互动场景", "topics": [], "tools": [], "seconds": 21.7, "size": [2076, 2152]}
+{"id": "C0852", "category": "视听", "topics": [], "tools": [], "seconds": 60, "size": [1080, 1920]}
+{"id": "C0853", "category": "视听", "topics": ["声学处理"], "tools": ["Codex"], "seconds": 33, "size": [1920, 1080]}
+{"id": "C0854", "category": "互动场景", "topics": ["科学可视化", "交互体验"], "tools": [], "seconds": 10.1, "size": [1080, 2376]}
+{"id": "C0855", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0856", "category": "三维", "topics": ["空间模拟"], "tools": [], "seconds": 30, "size": [900, 1200]}
+{"id": "C0857", "category": "视听", "topics": ["光影材质", "声画同步"], "tools": ["Suno", "Metal"], "seconds": 56.3, "size": [1080, 1920]}
+{"id": "C0858", "category": "多元实验", "topics": ["声学处理"], "tools": [], "seconds": 110, "size": [1280, 720]}
+{"id": "C0859", "category": "自动化", "topics": [], "tools": ["Magnific", "Nano Banana 3", "Seedance 2.5"], "seconds": 54.9, "size": [1920, 1080]}
+{"id": "C0860", "category": "视听", "topics": ["光影材质", "声学处理"], "tools": [], "seconds": 10, "size": [1920, 1080]}
+{"id": "C0861", "category": "视听", "topics": ["声画同步", "程序动画"], "tools": [], "seconds": 48.8, "size": [1080, 1350]}
+{"id": "C0862", "category": "视听", "topics": ["声画同步", "镜头叙事"], "tools": [], "seconds": 18, "size": [1080, 1080]}
+{"id": "C0863", "category": "对照实验", "topics": [], "tools": [], "seconds": 25, "size": [1440, 1796]}
+{"id": "C0864", "category": "视听", "topics": ["声画同步"], "tools": ["Codex"], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0865", "category": "对照实验", "topics": [], "tools": [], "seconds": 21.9, "size": [1080, 1200]}
+{"id": "C0866", "category": "视听", "topics": [], "tools": [], "seconds": 164.4, "size": [1920, 1080]}
+{"id": "C0867", "category": "多元实验", "topics": [], "tools": [], "seconds": 12, "size": [1080, 1920]}
+{"id": "C0868", "category": "多元实验", "topics": ["海洋水下"], "tools": [], "seconds": 26.4, "size": [1080, 1348]}
+{"id": "C0869", "category": "工程", "topics": [], "tools": [], "seconds": 10, "size": [1600, 1600]}
+{"id": "C0870", "category": "互动场景", "topics": ["城市夜景", "镜头叙事"], "tools": ["Three.js"], "seconds": 120, "size": [3840, 2160]}
+{"id": "C0871", "category": "多元实验", "topics": ["光影材质"], "tools": [], "seconds": 36, "size": [1920, 2160]}
+{"id": "C0872", "category": "多元实验", "topics": [], "tools": [], "seconds": 51.3, "size": [1280, 720]}
+{"id": "C0873", "category": "对照实验", "topics": [], "tools": [], "seconds": 13.7, "size": [2160, 2160]}
+{"id": "C0874", "category": "多元实验", "topics": [], "tools": [], "seconds": 83.3, "size": [1236, 908]}
+{"id": "C0875", "category": "三维", "topics": ["建筑空间"], "tools": ["GPT Images", "Tripo", "Blender", "Godot"], "seconds": 52.4, "size": [1280, 720]}
+{"id": "C0876", "category": "视听", "topics": ["动物运动"], "tools": [], "seconds": 45.6, "size": [2416, 1592]}
+{"id": "C0877", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 106.7, "size": [1920, 1080]}
+{"id": "C0878", "category": "对照实验", "topics": [], "tools": [], "seconds": 18, "size": [1080, 1350]}
+{"id": "C0879", "category": "互动场景", "topics": ["机械交通"], "tools": [], "seconds": 33, "size": [1080, 1080]}
+{"id": "C0880", "category": "视听", "topics": [], "tools": [], "seconds": 62, "size": [1920, 1080]}
+{"id": "C0881", "category": "多元实验", "topics": [], "tools": [], "seconds": 18.8, "size": [1664, 1024]}
+{"id": "C0882", "category": "视听", "topics": [], "tools": [], "seconds": 45, "size": [1920, 1080]}
+{"id": "C0883", "category": "互动场景", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0884", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0885", "category": "视听", "topics": [], "tools": [], "seconds": 28, "size": [1920, 1080]}
+{"id": "C0886", "category": "多元实验", "topics": [], "tools": [], "seconds": 11.5, "size": [1280, 720]}
+{"id": "C0887", "category": "多元实验", "topics": ["程序动画", "镜头叙事"], "tools": [], "seconds": 10, "size": [1280, 720]}
+{"id": "C0888", "category": "三维", "topics": [], "tools": [], "seconds": 25, "size": [1920, 1080]}
+{"id": "C0889", "category": "视听", "topics": ["镜头叙事"], "tools": ["Spawn", "HappyWan"], "seconds": 22.9, "size": [1080, 1920]}
+{"id": "C0890", "category": "自动化", "topics": [], "tools": ["Pi Agent", "Chrome"], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0891", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [854, 480]}
+{"id": "C0892", "category": "视听", "topics": [], "tools": [], "seconds": 40, "size": [3840, 2160]}
+{"id": "C0893", "category": "视听", "topics": ["空间模拟"], "tools": [], "seconds": 120, "size": [720, 1280]}
+{"id": "C0894", "category": "多元实验", "topics": [], "tools": [], "seconds": 7.4, "size": [2952, 2160]}
+{"id": "C0895", "category": "视听", "topics": [], "tools": [], "seconds": 72, "size": [720, 306]}
+{"id": "C0896", "category": "视听", "topics": ["动态排版"], "tools": [], "seconds": 14, "size": [1080, 1920]}
+{"id": "C0897", "category": "自动化", "topics": ["声学处理"], "tools": [], "seconds": 12.1, "size": [1080, 1350]}
+{"id": "C0898", "category": "三维", "topics": [], "tools": ["Blender"], "seconds": 52.8, "size": [1168, 590]}
+{"id": "C0899", "category": "多元实验", "topics": ["声画同步", "声学处理"], "tools": ["Suno"], "seconds": 209.6, "size": [1024, 576]}
+{"id": "C0900", "category": "对照实验", "topics": [], "tools": [], "seconds": 29, "size": [1080, 1216]}
+{"id": "C0901", "category": "多元实验", "topics": [], "tools": [], "seconds": 40, "size": [3840, 2160]}
+{"id": "C0902", "category": "三维", "topics": ["光影材质", "声学处理", "程序动画"], "tools": [], "seconds": 16, "size": [1152, 540]}
+{"id": "C0903", "category": "视听", "topics": ["声画同步"], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0904", "category": "对照实验", "topics": [], "tools": [], "seconds": 24, "size": [1080, 1350]}
+{"id": "C0905", "category": "对照实验", "topics": [], "tools": [], "seconds": 20.5, "size": [1080, 1920]}
+{"id": "C0906", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0907", "category": "视听", "topics": [], "tools": [], "seconds": 40.1, "size": [1280, 720]}
+{"id": "C0908", "category": "视听", "topics": ["光影材质", "镜头叙事"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0909", "category": "互动场景", "topics": ["声画同步"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0910", "category": "多元实验", "topics": ["科幻想象"], "tools": [], "seconds": 40, "size": [1280, 720]}
+{"id": "C0911", "category": "互动场景", "topics": ["光影材质", "声学处理"], "tools": [], "seconds": 10, "size": [1600, 900]}
+{"id": "C0912", "category": "对照实验", "topics": [], "tools": [], "seconds": 40, "size": [864, 1080]}
+{"id": "C0913", "category": "对照实验", "topics": [], "tools": [], "seconds": 29.5, "size": [1440, 1796]}
+{"id": "C0914", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0915", "category": "科普", "topics": ["科学可视化"], "tools": ["Codex"], "seconds": 16, "size": [1440, 1440]}
+{"id": "C0916", "category": "视听", "topics": [], "tools": ["LLM Gateway"], "seconds": 24, "size": [1920, 1080]}
+{"id": "C0917", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [1280, 720]}
+{"id": "C0918", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 4, "size": [1080, 750]}
+{"id": "C0919", "category": "视听", "topics": ["声画同步", "声学处理", "科学可视化"], "tools": [], "seconds": 120, "size": [1080, 1080]}
+{"id": "C0920", "category": "视听", "topics": [], "tools": [], "seconds": 36, "size": [3840, 2160]}
+{"id": "C0921", "category": "多元实验", "topics": [], "tools": [], "seconds": 24, "size": [2560, 1080]}
+{"id": "C0922", "category": "对照实验", "topics": ["建筑空间"], "tools": [], "seconds": 120, "size": [1920, 1080]}
+{"id": "C0923", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 65, "size": [1920, 1080]}
+{"id": "C0924", "category": "对照实验", "topics": ["液态玻璃"], "tools": [], "seconds": 49.1, "size": [720, 864]}
+{"id": "C0925", "category": "自动化", "topics": [], "tools": ["ScaleBot MCP"], "seconds": 24.4, "size": [1280, 720]}
+{"id": "C0926", "category": "互动场景", "topics": [], "tools": ["Unreal Engine", "Tripo", "GameLens"], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0927", "category": "界面", "topics": [], "tools": [], "seconds": 11.3, "size": [3452, 1918]}
+{"id": "C0928", "category": "多元实验", "topics": [], "tools": [], "seconds": 25, "size": [1920, 1080]}
+{"id": "C0929", "category": "界面", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0930", "category": "多元实验", "topics": [], "tools": [], "seconds": 16.4, "size": [1920, 1080]}
+{"id": "C0931", "category": "多元实验", "topics": [], "tools": [], "seconds": 10, "size": [1280, 720]}
+{"id": "C0932", "category": "视听", "topics": [], "tools": ["Suno"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0933", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0934", "category": "视听", "topics": [], "tools": [], "seconds": 14, "size": [720, 1280]}
+{"id": "C0935", "category": "互动场景", "topics": ["液态玻璃", "声学处理", "镜头叙事"], "tools": [], "seconds": 36.1, "size": [1920, 1080]}
+{"id": "C0936", "category": "多元实验", "topics": [], "tools": [], "seconds": 21, "size": [1920, 1080]}
+{"id": "C0937", "category": "三维", "topics": [], "tools": ["Three.js"], "seconds": 25, "size": [3840, 2160]}
+{"id": "C0938", "category": "多元实验", "topics": ["空间模拟"], "tools": [], "seconds": 34, "size": [1920, 1080]}
+{"id": "C0939", "category": "对照实验", "topics": [], "tools": [], "seconds": 17, "size": [1080, 1350]}
+{"id": "C0940", "category": "对照实验", "topics": [], "tools": ["Three.js"], "seconds": 23.1, "size": [1920, 1080]}
+{"id": "C0941", "category": "视听", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0942", "category": "视听", "topics": ["程序动画"], "tools": [], "seconds": 15, "size": [1920, 840]}
+{"id": "C0943", "category": "视听", "topics": [], "tools": [], "seconds": 193.3, "size": [1280, 720]}
+{"id": "C0944", "category": "互动场景", "topics": [], "tools": [], "seconds": 16, "size": [1280, 720]}
+{"id": "C0945", "category": "多元实验", "topics": [], "tools": [], "seconds": 12.2, "size": [3840, 2160]}
+{"id": "C0946", "category": "视听", "topics": [], "tools": [], "seconds": 15.8, "size": [1920, 1080]}
+{"id": "C0947", "category": "自动化", "topics": [], "tools": ["Unreal Engine"], "seconds": 5, "size": [1920, 1044]}
+{"id": "C0948", "category": "多元实验", "topics": [], "tools": [], "seconds": 90, "size": [1920, 1080]}
+{"id": "C0949", "category": "多元实验", "topics": [], "tools": [], "seconds": 36, "size": [960, 540]}
+{"id": "C0950", "category": "多元实验", "topics": [], "tools": [], "seconds": 37.7, "size": [1080, 1920]}
+{"id": "C0951", "category": "互动场景", "topics": [], "tools": ["Three.js", "Blender"], "seconds": 60.5, "size": [1920, 1080]}
+{"id": "C0952", "category": "三维", "topics": [], "tools": [], "seconds": 34.6, "size": [1290, 2186]}
+{"id": "C0953", "category": "三维", "topics": ["镜头叙事"], "tools": [], "seconds": 84.4, "size": [3420, 1874]}
+{"id": "C0954", "category": "多元实验", "topics": ["交互体验"], "tools": [], "seconds": 87.1, "size": [2202, 1080]}
+{"id": "C0955", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1280, 538]}
+{"id": "C0956", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0957", "category": "多元实验", "topics": ["声学处理", "镜头叙事"], "tools": [], "seconds": 12, "size": [1920, 960]}
+{"id": "C0958", "category": "多元实验", "topics": [], "tools": [], "seconds": 152.6, "size": [3840, 2160]}
+{"id": "C0959", "category": "自动化", "topics": [], "tools": ["Runway MCP"], "seconds": 40, "size": [1280, 720]}
+{"id": "C0960", "category": "视听", "topics": ["镜头叙事"], "tools": ["Three.js", "Sculta"], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0961", "category": "多元实验", "topics": [], "tools": [], "seconds": 194.4, "size": [1920, 1080]}
+{"id": "C0962", "category": "互动场景", "topics": ["建筑空间"], "tools": [], "seconds": 56.7, "size": [3022, 1586]}
+{"id": "C0963", "category": "多元实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C0964", "category": "视觉设计", "topics": ["水墨山水"], "tools": [], "seconds": 42, "size": [3840, 1920]}
+{"id": "C0965", "category": "视听", "topics": ["品牌广告", "镜头叙事"], "tools": ["Three.js"], "seconds": 27, "size": [1920, 1080]}
+{"id": "C0966", "category": "对照实验", "topics": [], "tools": [], "seconds": 10.5, "size": [1080, 1350]}
+{"id": "C0967", "category": "多元实验", "topics": [], "tools": [], "seconds": 177.8, "size": [1920, 1080]}
+{"id": "C0968", "category": "多元实验", "topics": [], "tools": [], "seconds": 35, "size": [1080, 1920]}
+{"id": "C0969", "category": "多元实验", "topics": [], "tools": [], "seconds": 88.5, "size": [1978, 1080]}
+{"id": "C0970", "category": "视听", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0971", "category": "视听", "topics": ["粒子流体"], "tools": ["Three.js"], "seconds": 75, "size": [1920, 1080]}
+{"id": "C0972", "category": "视听", "topics": ["建筑空间"], "tools": ["Blender"], "seconds": 60, "size": [3840, 1608]}
+{"id": "C0973", "category": "多元实验", "topics": [], "tools": [], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0974", "category": "三维", "topics": ["空间模拟", "镜头叙事"], "tools": ["Three.js"], "seconds": 46.5, "size": [1280, 720]}
+{"id": "C0975", "category": "视听", "topics": ["镜头叙事"], "tools": [], "seconds": 180, "size": [1280, 536]}
+{"id": "C0976", "category": "界面", "topics": ["交互体验"], "tools": [], "seconds": 25.6, "size": [1920, 1080]}
+{"id": "C0977", "category": "对照实验", "topics": [], "tools": [], "seconds": 52.4, "size": [564, 656]}
+{"id": "C0978", "category": "视听", "topics": [], "tools": ["HappyWan"], "seconds": 30, "size": [1920, 824]}
+{"id": "C0979", "category": "多元实验", "topics": ["光影材质"], "tools": [], "seconds": 5, "size": [1080, 1920]}
+{"id": "C0980", "category": "视听", "topics": ["品牌广告"], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C0981", "category": "对照实验", "topics": ["光影材质"], "tools": ["Three.js"], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0982", "category": "视觉设计", "topics": ["复古像素"], "tools": [], "seconds": 40.8, "size": [3248, 1952]}
+{"id": "C0983", "category": "视听", "topics": ["镜头叙事"], "tools": [], "seconds": 24, "size": [1080, 1350]}
+{"id": "C0984", "category": "视听", "topics": [], "tools": [], "seconds": 90, "size": [1280, 720]}
+{"id": "C0985", "category": "多元实验", "topics": [], "tools": [], "seconds": 25, "size": [1080, 1350]}
+{"id": "C0986", "category": "三维", "topics": ["建筑空间"], "tools": ["Blender", "Three.js"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C0987", "category": "互动场景", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C0988", "category": "对照实验", "topics": [], "tools": ["Three.js"], "seconds": 52.4, "size": [720, 720]}
+{"id": "C0989", "category": "三维", "topics": ["建筑空间"], "tools": [], "seconds": 19.7, "size": [1152, 1960]}
+{"id": "C0990", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1280, 1620]}
+{"id": "C0991", "category": "界面", "topics": [], "tools": [], "seconds": 15, "size": [1080, 1920]}
+{"id": "C0992", "category": "视听", "topics": [], "tools": [], "seconds": 18, "size": [1920, 1080]}
+{"id": "C0993", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1504]}
+{"id": "C0994", "category": "多元实验", "topics": [], "tools": [], "seconds": 6, "size": [1600, 960]}
+{"id": "C0995", "category": "对照实验", "topics": [], "tools": [], "seconds": 21, "size": [720, 900]}
+{"id": "C0996", "category": "多元实验", "topics": [], "tools": [], "seconds": 24.1, "size": [2346, 1320]}
+{"id": "C0997", "category": "多元实验", "topics": [], "tools": [], "seconds": 20.4, "size": [2558, 1438]}
+{"id": "C0998", "category": "对照实验", "topics": [], "tools": [], "seconds": 20, "size": [1080, 1350]}
+{"id": "C0999", "category": "多元实验", "topics": [], "tools": ["Remotion"], "seconds": 27.7, "size": [1920, 1080]}
+{"id": "C1000", "category": "界面", "topics": ["声画同步"], "tools": ["Python", "Nano Banana 3"], "seconds": 15, "size": [1080, 1350]}
+{"id": "C1001", "category": "多元实验", "topics": [], "tools": [], "seconds": 73.3, "size": [1978, 1080]}
+{"id": "C1002", "category": "视听", "topics": [], "tools": [], "seconds": 48, "size": [1920, 1080]}
+{"id": "C1003", "category": "三维", "topics": ["建筑空间", "动态排版"], "tools": ["Codex", "Blender"], "seconds": 60, "size": [1920, 1080]}
+{"id": "C1004", "category": "多元实验", "topics": [], "tools": [], "seconds": 26.3, "size": [1440, 1796]}
+{"id": "C1005", "category": "多元实验", "topics": ["城市夜景"], "tools": [], "seconds": 42, "size": [1280, 720]}
+{"id": "C1006", "category": "多元实验", "topics": [], "tools": [], "seconds": 10.8, "size": [1080, 1350]}
+{"id": "C1007", "category": "多元实验", "topics": ["程序动画"], "tools": [], "seconds": 4, "size": [1920, 1080]}
+{"id": "C1008", "category": "视听", "topics": [], "tools": [], "seconds": 35, "size": [1320, 2868]}
+{"id": "C1009", "category": "多元实验", "topics": [], "tools": [], "seconds": 309, "size": [1280, 544]}
+{"id": "C1010", "category": "多元实验", "topics": [], "tools": [], "seconds": 21, "size": [1080, 1350]}
+{"id": "C1011", "category": "多元实验", "topics": [], "tools": [], "seconds": 10, "size": [1920, 1080]}
+{"id": "C1012", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [2560, 1080]}
+{"id": "C1013", "category": "多元实验", "topics": [], "tools": ["Three.js"], "seconds": 48, "size": [3840, 2160]}
+{"id": "C1014", "category": "三维", "topics": [], "tools": [], "seconds": 45.5, "size": [2558, 1438]}
+{"id": "C1015", "category": "对照实验", "topics": ["海洋水下"], "tools": [], "seconds": 26.5, "size": [1920, 1200]}
+{"id": "C1016", "category": "多元实验", "topics": [], "tools": [], "seconds": 61, "size": [1920, 1080]}
+{"id": "C1017", "category": "视听", "topics": [], "tools": [], "seconds": 10, "size": [1280, 720]}
+{"id": "C1018", "category": "视听", "topics": ["镜头叙事"], "tools": ["Blender"], "seconds": 105, "size": [1920, 1080]}
+{"id": "C1019", "category": "多元实验", "topics": [], "tools": [], "seconds": 63, "size": [3840, 2160]}
+{"id": "C1020", "category": "多元实验", "topics": [], "tools": [], "seconds": 47.5, "size": [874, 736]}
+{"id": "C1021", "category": "视听", "topics": ["光影材质", "声学处理", "空间模拟"], "tools": [], "seconds": 25, "size": [1080, 1080]}
+{"id": "C1022", "category": "多元实验", "topics": [], "tools": ["Magnific"], "seconds": 45, "size": [1080, 1920]}
+{"id": "C1023", "category": "对照实验", "topics": ["动物运动"], "tools": [], "seconds": 27, "size": [1080, 1920]}
+{"id": "C1024", "category": "多元实验", "topics": [], "tools": [], "seconds": 28.3, "size": [1920, 1080]}
+{"id": "C1025", "category": "视听", "topics": ["声学处理"], "tools": [], "seconds": 32.5, "size": [1920, 1080]}
+{"id": "C1026", "category": "对照实验", "topics": [], "tools": [], "seconds": 50, "size": [1080, 1920]}
+{"id": "C1027", "category": "三维", "topics": [], "tools": [], "seconds": 13.3, "size": [3840, 2160]}
+{"id": "C1028", "category": "多元实验", "topics": [], "tools": [], "seconds": 6.6, "size": [1344, 768]}
+{"id": "C1029", "category": "互动场景", "topics": ["光影材质"], "tools": [], "seconds": 17.6, "size": [1940, 1080]}
+{"id": "C1030", "category": "三维", "topics": ["光影材质", "程序动画"], "tools": ["Codex", "Blender", "Modal"], "seconds": 40, "size": [1080, 1080]}
+{"id": "C1031", "category": "视听", "topics": ["品牌广告", "镜头叙事"], "tools": [], "seconds": 33.5, "size": [1920, 1080]}
+{"id": "C1032", "category": "多元实验", "topics": [], "tools": [], "seconds": 90, "size": [2160, 1080]}
+{"id": "C1033", "category": "多元实验", "topics": [], "tools": [], "seconds": 56.7, "size": [3022, 1586]}
+{"id": "C1034", "category": "多元实验", "topics": [], "tools": [], "seconds": 20, "size": [1920, 1080]}
+{"id": "C1035", "category": "视听", "topics": [], "tools": ["HyperFrames"], "seconds": 22, "size": [1920, 1080]}
+{"id": "C1036", "category": "互动场景", "topics": ["声学处理", "交互体验", "科幻想象", "镜头叙事"], "tools": [], "seconds": 38.1, "size": [1448, 720]}
+{"id": "C1037", "category": "视听", "topics": ["建筑空间"], "tools": [], "seconds": 46, "size": [1920, 1080]}
+{"id": "C1038", "category": "视听", "topics": [], "tools": [], "seconds": 12, "size": [1080, 1350]}
+{"id": "C1039", "category": "视听", "topics": ["品牌广告"], "tools": [], "seconds": 16, "size": [2160, 3840]}
+{"id": "C1040", "category": "对照实验", "topics": [], "tools": [], "seconds": 30, "size": [1920, 1080]}
+{"id": "C1041", "category": "多元实验", "topics": [], "tools": [], "seconds": 5, "size": [1920, 1080]}
+{"id": "C1042", "category": "多元实验", "topics": [], "tools": [], "seconds": 119, "size": [1620, 1080]}
+{"id": "C1043", "category": "视听", "topics": ["镜头叙事"], "tools": [], "seconds": 22.2, "size": [1080, 1920]}
+{"id": "C1044", "category": "视听", "topics": [], "tools": [], "seconds": 60, "size": [960, 540]}
+{"id": "C1045", "category": "多元实验", "topics": ["程序动画"], "tools": [], "seconds": 49, "size": [800, 980]}
+{"id": "C1046", "category": "多元实验", "topics": ["动态排版"], "tools": [], "seconds": 9.3, "size": [1280, 720]}
+{"id": "C1047", "category": "对照实验", "topics": [], "tools": [], "seconds": 16.8, "size": [720, 1280]}
+{"id": "C1048", "category": "视听", "topics": ["声学处理", "历史复原"], "tools": [], "seconds": 29.7, "size": [720, 1280]}
+{"id": "C1049", "category": "三维", "topics": ["建筑空间"], "tools": [], "seconds": 120, "size": [1920, 1080]}
+{"id": "C1050", "category": "互动场景", "topics": [], "tools": [], "seconds": 12.8, "size": [1920, 1080]}
+{"id": "C1051", "category": "视听", "topics": ["建筑空间", "历史复原"], "tools": ["Blender"], "seconds": 28.8, "size": [1984, 2400]}
+{"id": "C1052", "category": "视听", "topics": [], "tools": [], "seconds": 183.1, "size": [1080, 1440]}
+{"id": "C1053", "category": "多元实验", "topics": [], "tools": ["Motion", "ElevenLabs"], "seconds": 45, "size": [1080, 1920]}
+{"id": "C1054", "category": "对照实验", "topics": ["光影材质", "复古像素", "镜头叙事"], "tools": [], "seconds": 20, "size": [1080, 1350]}
+{"id": "C1055", "category": "视听", "topics": [], "tools": [], "seconds": 48, "size": [3840, 2160]}
+{"id": "C1056", "category": "多元实验", "topics": [], "tools": [], "seconds": 30, "size": [1080, 1920]}
+{"id": "C1057", "category": "多元实验", "topics": [], "tools": [], "seconds": 52, "size": [910, 512]}
+{"id": "C1058", "category": "多元实验", "topics": [], "tools": [], "seconds": 24, "size": [1920, 1080]}
+{"id": "C1059", "category": "三维", "topics": ["建筑空间", "城市夜景"], "tools": ["Blender"], "seconds": 60, "size": [3840, 2160]}
+{"id": "C1060", "category": "多元实验", "topics": [], "tools": [], "seconds": 24, "size": [1920, 1080]}
+{"id": "C1061", "category": "多元实验", "topics": ["动物运动"], "tools": [], "seconds": 10, "size": [1280, 720]}
+{"id": "C1062", "category": "多元实验", "topics": [], "tools": [], "seconds": 36, "size": [1920, 1080]}
+{"id": "C1063", "category": "多元实验", "topics": [], "tools": [], "seconds": 12.9, "size": [1920, 1152]}
