@@ -1,4 +1,9 @@
 """Search anonymized production metadata. Suggestions are editorial."""
+import os, sys
+if os.name=='nt':
+    os.environ['PYTHONUTF8']='1'
+    for stream in (sys.stdout,sys.stderr):
+        stream.reconfigure(encoding='utf-8',errors='replace')
 import argparse,json
 from pathlib import Path
 p=argparse.ArgumentParser()

@@ -1,4 +1,9 @@
 """Standalone editable motion study. Python 3.9+, Pillow, FFmpeg and ffprobe."""
+import os, sys
+if os.name=='nt':
+    os.environ['PYTHONUTF8']='1'
+    for stream in (sys.stdout,sys.stderr):
+        stream.reconfigure(encoding='utf-8',errors='replace')
 import tempfile, argparse, json, random, shutil, sys, subprocess, wave
 from math import sin, cos, exp, tau, pi
 from pathlib import Path

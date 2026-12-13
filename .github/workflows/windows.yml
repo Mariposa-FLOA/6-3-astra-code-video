@@ -1,0 +1,45 @@
+name: Windows smoke test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'assets/**', 'tests/**', 'Start-Windows.cmd', 'start.py', 'requirements.txt', '.github/workflows/windows.yml']
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare FFmpeg
+        shell: pwsh
+        run: |
+          if (!(Get-Command ffmpeg -ErrorAction SilentlyContinue) -or !(Get-Command ffprobe -ErrorAction SilentlyContinue)) {
+            choco install ffmpeg -y --no-progress
+            if ($LASTEXITCODE -ne 0) { throw "FFmpeg install failed" }
+          }
+          ffmpeg -version
+          ffprobe -version
+      - name: Launch from a fresh ZIP in a Unicode path
+        shell: pwsh
+        env:
+          ASTRA_NONINTERACTIVE: '1'
+        run: |
+          git archive --format=zip -o "$env:RUNNER_TEMP/astra.zip" HEAD
+          $root = "$env:RUNNER_TEMP/影片 测试"
+          Expand-Archive "$env:RUNNER_TEMP/astra.zip" -DestinationPath $root
+          Set-Location $root
+          @('4','2','1','') | & .\Start-Windows.cmd
+          if ($LASTEXITCODE -ne 0) { throw "Launcher failed" }
+          python -X utf8 scripts/check.py outputs/first/film.mp4 540x960 24 192
+          if ($LASTEXITCODE -ne 0) { throw "Wrong output" }
+          python -X utf8 start.py --doctor
+          if ($LASTEXITCODE -ne 0) { throw "Doctor failed" }
+          python -X utf8 tests/smoke.py
+          if ($LASTEXITCODE -ne 0) { throw "Smoke tests failed" }

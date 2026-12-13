@@ -1,4 +1,9 @@
 """Local end-to-end regression tests. No network or specialist hardware needed."""
+import os, sys
+if os.name=='nt':
+    os.environ['PYTHONUTF8']='1'
+    for stream in (sys.stdout,sys.stderr):
+        stream.reconfigure(encoding='utf-8',errors='replace')
 import json
 import subprocess
 import sys

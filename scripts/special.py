@@ -1,4 +1,9 @@
 """Optional standalone specialist shots, with music, a timeline and QC."""
+import os, sys
+if os.name=='nt':
+    os.environ['PYTHONUTF8']='1'
+    for stream in (sys.stdout,sys.stderr):
+        stream.reconfigure(encoding='utf-8',errors='replace')
 from studio import HERE,score
 from pathlib import Path
 import subprocess as sp, sys, shutil, argparse, json
@@ -12,9 +17,14 @@ a=p.parse_args()
 w,h=map(int,a.size.split('x'));n=round(a.seconds*a.fps)
 if min(w,h,a.fps,n)<1 or w%2 or h%2:p.error('invalid geometry or length')
 metal=a.engine=='metal'
+if metal and sys.platform!='darwin':p.error('Metal 只适用于 Mac。Windows 可改用 blender，或运行 start.py --menu。')
+if not metal and os.name=='nt' and not shutil.which('blender'):
+ for exe in sorted((Path(os.environ.get('ProgramFiles','C:/Program Files'))/'Blender Foundation').glob('Blender */blender.exe'),reverse=True):
+  os.environ['PATH']=str(exe.parent)+os.pathsep+os.environ.get('PATH','')
+  break
 for name in ['ffmpeg','ffprobe']+(['bash','clang'] if metal else ['blender']):
  if not shutil.which(name):p.error('missing '+name)
-if metal and sys.platform!='darwin':p.error('Metal requires macOS')
+
 root=a.output.resolve()
 if root.exists():p.error('目录已存在，请换一个新目录。')
 root.mkdir(parents=True,exist_ok=False)

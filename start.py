@@ -9,10 +9,19 @@ ROOT = Path(__file__).resolve().parent
 ENV = ROOT / '.venv'
 PY = ENV / ('Scripts/python.exe' if os.name == 'nt' else 'bin/python')
 args = sys.argv[1:]
+if os.name=='nt':
+    os.environ['PYTHONUTF8']='1'
+    for stream in (sys.stdout,sys.stderr):
+        stream.reconfigure(encoding='utf-8',errors='replace')
+    for directory in (ROOT/'tools'/'ffmpeg'/'bin',ROOT/'tools'/'bin'):
+        if all((directory/f'{name}.exe').is_file() for name in ('ffmpeg','ffprobe')):
+            os.environ['PATH']=str(directory)+os.pathsep+os.environ.get('PATH','')
+            break
 if sys.version_info < (3, 9):
     sys.exit('请使用 Python 3.9 或更高版本。')
 if '--help' in args or '-h' in args:
-    print("""python start.py --doctor     检查 Python、Pillow、FFmpeg 和编码器
+    print("""python start.py --menu       选择画面、画幅、清晰度及音乐
+python start.py --doctor     检查 Python、Pillow、FFmpeg 和编码器
 python start.py --setup      按需创建 .venv、安装 Pillow 并试渲
 python start.py              自动选择空目录并制作带声样片
 python start.py --preset peaks --size 540x720 --seconds 5
@@ -23,6 +32,8 @@ python start.py --list       展示通用路线
 print('Python', sys.version.split()[0],flush=True)
 for tool in ('ffmpeg','ffprobe'):
     if not shutil.which(tool):
+        if os.name=='nt':
+            print('可在终端执行 winget install --id Gyan.FFmpeg -e ，或将 ffmpeg.exe 和 ffprobe.exe 放在 tools\\ffmpeg\\bin 中。')
         sys.exit('找不到 '+tool+'。请安装包含 ffmpeg 和 ffprobe 的 FFmpeg 并加入 PATH，重开终端再试。')
     print(tool,shutil.which(tool),flush=True)
 enc = subprocess.run(['ffmpeg','-hide_banner','-encoders'],capture_output=True)
@@ -45,6 +56,31 @@ if not ready(python):
 if '--doctor' in args:
     print('基础环境可用。Metal 和 Blender 为可选项。')
     sys.exit()
+if '--menu' in args:
+    def choose(title,options):
+        print('\n'+title)
+        for number,(label,_) in enumerate(options,1):
+            print(f'  {number}  {label}')
+        while True:
+            try:
+                answer=input('输入编号，回车选第一项，Q 退出 > ').strip().lower() or '1'
+            except (EOFError,KeyboardInterrupt):
+                sys.exit('已取消。')
+            if answer=='q':
+                sys.exit()
+            if answer in [str(i) for i in range(1,len(options)+1)]:
+                return options[int(answer)-1][1]
+            print('编号无效，请重选。')
+    preset=choose('01 / 选择样片',[('朱砂折扇','ink'),('雾岭飞鸟','peaks'),('复古示波','retro'),('黑胶动字','club')])
+    portrait=choose('02 / 选择画幅',[('横屏 16:9',False),('竖屏 9:16',True),('竖屏 3:4','3:4')])
+    width=choose('03 / 选择清晰度',[('快速试镜',960),('全高清',1920),('超高清 · 渲染时间更长',3840)])
+    height=width*9//16
+    if portrait:
+        width,height=(height,width) if portrait is True else (width*3//4,width)
+    music=input('04 / 回车使用合成节拍，或输入带引号的本地音乐路径（至少 8 秒） > ').strip().strip('"')
+    args=['--preset',preset,'--size',f'{width}x{height}']
+    if music:
+        args+=['--music',music,'--snap']
 out = Path('outputs/first')
 if '--out' in args:
     i=args.index('--out')
@@ -56,4 +92,7 @@ else:
     while out.exists():
         i+=1
         out=Path('outputs')/('first-%02d'%i)
-sys.exit(subprocess.call([str(python),str(ROOT/'scripts'/'studio.py'),str(out),*args]))
+status = subprocess.call([str(python),str(ROOT/'scripts'/'studio.py'),str(out),*args])
+if status==0 and '--menu' in sys.argv and os.name=='nt' and not os.environ.get('ASTRA_NONINTERACTIVE'):
+    os.startfile(str(out.resolve()))
+sys.exit(status)
